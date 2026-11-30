@@ -1,21 +1,111 @@
 {
-  "updated": "2026-11-03",
-  "summary": "Ruhige Woche: kein großer US-IPO angesetzt. **Anthropic** hat den S-1 öffentlich gemacht (Ticker ANT), **OPay** zog den IPO nach der Bepreisung zurück.",
-  "headline": "Kuratierter Überblick anstehender Börsengänge in den USA und Europa. Stand Dienstag (3. November) — für die Woche ab 2. November listet Renaissance Capital in den USA nur einen kleinen SPAC (Football Manager SPAC, rund 100 Mio. USD), Renaissance spricht von einem ruhigen Start in den November. **Anthropic** hat am 26. Oktober den S-1 öffentlich eingereicht (Nasdaq Global Select Market, Ticker **ANT**) und am 2. November mit einem geänderten S-1 die Q3-Zahlen nachgereicht (rund 17 Mrd. USD Umsatz); Preisspanne und Termin stehen noch aus, laut WSJ-Berichten wird ein Debüt in der Woche vor Thanksgiving angepeilt. **OPay (OPAY)** preiste am 29. Oktober 16 Mio. ADS am unteren Ende bei 19 USD (rund 304 Mio. USD), der Handel kam aber nicht zustande: Wegen einer Anfrage einer nicht genannten ausländischen Aufsichtsbehörde wurde der Underwriting-Vertrag einvernehmlich aufgelöst. **N4 Group** notiert seit 26. Oktober an der Euronext Growth Paris. **SB Energy** verschiebt laut The Information auf Dezember oder später, **Nscale** und **Westinghouse** weiterhin ohne Preisspanne, **KNDS** bleibt verschoben. Aus Platzgründen (max. 10 Einträge) nicht gelistet: Football Manager SPAC (FBLLU), TRex Bio (TRXB), Accelevation (ACCV), Oura (verschoben), Bamboo Insurance (verschoben), Discord (ohne Termin), Visma (auf 2027 verschoben). Nicht bestätigte Termine sind als erwartet gekennzeichnet.",
+  "updated": "2026-11-30",
+  "summary": "Ruhige Woche nach dem Rekord-IPO von **Anthropic** (83 USD, 81,3 Mrd. USD). Kein größerer Deal angesetzt; **SB Energy** und **Nscale** weiter ohne Spanne.",
+  "headline": "Kuratierter Überblick anstehender Börsengänge in den USA und Europa. Stand Montag (30. November) — Renaissance Capital erwartet nach Thanksgiving eine ruhige Woche, für die Woche ab 30. November ist kein größerer US-IPO angesetzt; neu eingereicht wurden nur Klein-Deals (u. a. Algobizz, CSTS Enterprises, Indrocorp Technologies, Kalohexis, Earlens), Koei Group (Nasdaq: KOEI) hat am 24. November Konditionen für ein rund 23 Mio. USD schweres IPO gesetzt. **Anthropic (ANT)** hat am 18. November 980 Mio. Aktien über der Spanne (70–78 USD) zu 83 USD platziert — mit 81,3 Mrd. USD laut Renaissance der größte IPO der Geschichte — und eröffnete am 19. November an der Nasdaq bei 111,50 USD; in der Thanksgiving-Woche handelte die Aktie volatil. Mitte November kamen außerdem **Windward Bio (WWB)** mit starkem und **vVardis (VVVV)** mit schwachem Debüt an die Börse. **SB Energy** hat am 19. November den S-1 erneut geändert (Neunmonatszahlen), weiter ohne Spanne; **Nscale** erwägt laut Telegraph eine Verschiebung ins Jahr 2027 (nicht bestätigt). **Westinghouse** ist weiter nur vertraulich eingereicht. Bei **KNDS** hat sich der Bund laut Börsen-Zeitung grundsätzlich auf den Kauf von 50% geeinigt, ein neuer Börsentermin fehlt. **OPay** ohne neuen Anlauf. Aus Platzgründen (max. 10 Einträge) nicht mehr gelistet: City Therapeutics (CTY), Iambic Therapeutics (IAM), Koei Group (KOEI), Narragansett Bancorp, Oura, Discord, Visma. Nicht bestätigte Termine sind als erwartet gekennzeichnet.",
   "ipos": [
     {
       "company": "Anthropic",
       "symbol": "ANT",
-      "exchange": "Nasdaq Global Select Market (geplant)",
+      "exchange": "Nasdaq Global Select Market",
+      "region": "US",
+      "ipo_date": "2026-11-19",
+      "price_range": "gepreist bei 83 USD (über Spanne 70–78 USD)",
+      "status": "trading",
+      "note": "**Notiert seit 19. November 2026 an der Nasdaq unter ANT.** Am 18. November platzierte Anthropic 980 Mio. Aktien (155 Mio. mehr als zunächst geplant, rund 2% Altaktien) zu 83 USD je Aktie, über der Spanne von 70–78 USD. Erlös rund 81,3 Mrd. USD — laut Renaissance Capital der größte Börsengang aller Zeiten, vor SpaceX (75 Mrd. USD im Juni); zusätzlich eine begleitende Privatplatzierung über 26 Mrd. USD. Voll verwässerter Marktwert zum Ausgabepreis laut Renaissance rund 1,38 Bio. USD (andere Quellen nennen rund 1,5 Bio. USD). Erster Kurs 111,50 USD (rund +34%), danach starke Schwankungen, Schlusskurs am ersten Tag laut Berichten rund 97 USD (rund +17%). In der Thanksgiving-Woche blieb der Handel laut Renaissance volatil. KI-Labor hinter Claude; großes Konsortium um Goldman Sachs, Morgan Stanley, J.P. Morgan und Citi.",
+      "points": [
+        "Rekord-IPO: 980 Mio. Aktien zu 83 USD, rund 81,3 Mrd. USD Erlös",
+        "Erster Kurs 111,50 USD (+34%), erster Tag rund +17%",
+        "Seitdem volatiler Handel, Bewertung um 1,4 Bio. USD"
+      ]
+    },
+    {
+      "company": "Windward Bio",
+      "symbol": "WWB",
+      "exchange": "Nasdaq",
+      "region": "US",
+      "ipo_date": "2026-11-13",
+      "price_range": "gepreist bei 17 USD (Mitte von 16–18 USD)",
+      "status": "trading",
+      "note": "**Notiert seit 13. November 2026 an der Nasdaq unter WWB** — rund 10,3 Mio. Aktien zu 17 USD (Mitte der Spanne), rund 175 Mio. USD brutto; dazu eine Privatplatzierung über 50 Mio. USD an eine Sanofi-Tochter (zusammen rund 225 Mio. USD). Schlusskurs am ersten Handelstag 28,50 USD (+68%). Biotech aus Basel; Hauptkandidat WIN378, ein Anti-TSLP-Antikörper gegen Asthma (Phase 2/3) und COPD (Phase 2), eine bestätigende Asthma-Studie soll im ersten Halbjahr 2027 starten. Laut BioSpace der 35. Biotech-IPO des Jahres 2026.",
+      "points": [
+        "Seit 13. November an der Nasdaq, erster Handelstag +68%",
+        "Rund 175 Mio. USD plus 50 Mio. USD Privatplatzierung an Sanofi",
+        "Hauptkandidat WIN378 (Anti-TSLP) gegen Asthma und COPD"
+      ]
+    },
+    {
+      "company": "vVardis",
+      "symbol": "VVVV",
+      "exchange": "NYSE",
+      "region": "US",
+      "ipo_date": "2026-11-13",
+      "price_range": "gepreist bei 18 USD (unter Spanne 21–24 USD)",
+      "status": "trading",
+      "note": "**Notiert seit 13. November 2026 an der NYSE unter VVVV** — rund 9,72 Mio. Aktien zu 18 USD, deutlich unter der Spanne von 21–24 USD (mehr Aktien, aber niedrigerer Preis), rund 175 Mio. USD brutto. Die Aktie eröffnete rund 22% unter dem Ausgabepreis und gehört damit zu den schwächsten Debüts des Jahres; am 18. November notierte sie bei rund 15,39 USD. Schweizer Dental-Unternehmen (gegründet 2020) mit Curodont, einer nicht-invasiven Behandlung von Karies im Frühstadium; Umsatz mit Curodont Repair Fluoride Plus in den ersten neun Monaten +112%. Konsortium Goldman Sachs, J.P. Morgan und UBS.",
+      "points": [
+        "Unter der Spanne bei 18 USD gepreist, rund 175 Mio. USD",
+        "Erster Kurs rund 22% unter Ausgabepreis",
+        "Schweizer Dental-Firma, Produkt Curodont gegen frühe Karies"
+      ]
+    },
+    {
+      "company": "SB Energy",
+      "symbol": "SBE",
+      "exchange": "Nasdaq Global Select Market / Nasdaq Texas (geplant)",
       "region": "US",
       "ipo_date": "",
-      "price_range": "Spanne offen; Bewertung diskutiert 1,5–1,6 Bio. USD",
+      "price_range": "Ziel 5–7 Mrd. USD Erlös — Spanne offen",
       "status": "expected",
-      "note": "**Öffentlicher S-1 seit 26. Oktober 2026:** Anthropic, PBC will Class-A-Aktien an der Nasdaq Global Select Market unter dem Ticker ANT notieren; Aktienzahl und Preisspanne sind laut Mitteilung noch nicht festgelegt. Am 2. November folgte ein geänderter S-1 mit den Q3-Zahlen: Umsatz rund 17 Mrd. USD (Wachstum gegenüber Q2 auf rund 47% verlangsamt), operativer Verlust von 567 Mio. USD nach 974 Mio. USD operativem Gewinn in Q2, bereinigt weiter profitabel (bereinigte operative Marge 15%). Nettoverlust Q3 rund 23,3 Mrd. USD, überwiegend durch Bilanzierungseffekte; ausgewiesen werden zudem Zahlungsverpflichtungen von rund 895 Mrd. USD, fast ausschließlich für Rechenleistung und Infrastruktur. Timing: Die Roadshow darf frühestens 15 Tage nach der öffentlichen Einreichung beginnen (also ab etwa 10. November); laut WSJ-Berichten könnte sie schon nächste Woche starten, das Listing wird für die Woche vor Thanksgiving angepeilt. Investoren drängen laut WSJ auf eine Bewertung von 1,5–1,6 Bio. USD statt der zuvor diskutierten rund 2 Bio. USD. KI-Labor hinter Claude, Entwickler von Claude Code. Konsortium um Goldman Sachs, JPMorgan und Morgan Stanley. Preisspanne und Termin nicht offiziell bestätigt.",
+      "note": "**Dritte S-1-Änderung am 19. November 2026, weiterhin ohne Preisspanne und Aktienzahl.** Neue Neunmonatszahlen: Umsatz rund 177,1 Mio. USD, den Aktionären zurechenbarer Nettoverlust rund 1,91 Mrd. USD (Vorjahr 440 Mio. USD), laut Berichten getrieben durch Belastungen aus OpenAI-Optionsscheinen. Nvidia will in einer Privatplatzierung für 1,5 Mrd. USD stimmrechtslose Aktien zum IPO-Preis kaufen und hat weitere 1,5 Mrd. USD zu 90% des IPO-Preises vorausbezahlt. Laut The Information (Ende Oktober) auf Dezember oder später verschoben, das Management beobachtete den Anthropic-IPO als Test. Auftragsbestand rund 439 Mrd. USD, das Rechenzentrumsgeschäft erzielt aber noch keine nennenswerten Umsätze. SoftBank-Tochter, geplanter Ticker SBE. Termin nicht bestätigt.",
       "points": [
-        "Öffentlicher S-1 seit 26.10., Ticker **ANT** an der Nasdaq",
-        "Q3-Umsatz rund 17 Mrd. USD, operativ leicht im Minus",
-        "Spanne offen; Debüt laut WSJ in der Woche vor Thanksgiving angepeilt"
+        "Geänderter S-1 am 19. November, weiter ohne Spanne",
+        "Neun Monate: 1,91 Mrd. USD Verlust, Nvidia will 3 Mrd. USD investieren",
+        "Laut Berichten frühestens Dezember"
+      ]
+    },
+    {
+      "company": "Nscale",
+      "symbol": "NSCL",
+      "exchange": "NYSE (geplant)",
+      "region": "US",
+      "ipo_date": "",
+      "price_range": "Ziel 30–35 Mrd. USD Bewertung — Spanne offen",
+      "status": "expected",
+      "note": "Londoner KI-Rechenzentrums-/Neocloud-Betreiber mit S-1 seit 18. September 2026 (NYSE, NSCL); auch der geänderte S-1 vom 12. November nennt **keine Preisspanne**. Laut The Telegraph (10. November, von Reuters ohne eigene Bestätigung weitergegeben) erwägt Nscale nach dem Ausverkauf bei KI-Werten, den Börsengang ins Jahr 2027 zu verschieben; eine Entscheidung oder offizielle Bestätigung gibt es nicht. Laut internem Memo hält das Management an einem Listing bis Jahresende bei 30–35 Mrd. USD fest, Investoren drängen laut Bloomberg auf 16–19 Mrd. USD. Belastend: Microsoft ist laut Berichten aus dem britischen Standort in Essex ausgestiegen, dort fehlt zudem der rechtzeitige Netzanschluss; Microsoft und Anthropic stehen laut Prospekt für rund 85% des Vertragswerts. Nvidia soll eine weitere Tranche über 1 Mrd. USD zeichnen. Termin nicht bestätigt.",
+      "points": [
+        "Laut Telegraph Verschiebung auf 2027 erwogen (unbestätigt)",
+        "Auch geänderter S-1 vom 12. November ohne Spanne",
+        "Microsoft laut Berichten aus britischem Standort ausgestiegen"
+      ]
+    },
+    {
+      "company": "Westinghouse Electric",
+      "symbol": "—",
+      "exchange": "noch offen (USA)",
+      "region": "US",
+      "ipo_date": "",
+      "price_range": "Zielbewertung über 50 Mrd. USD (kursierend) — Spanne offen",
+      "status": "expected",
+      "note": "Vertrauliche S-1-Einreichung seit 31. Juli 2026; **Stand 30. November keine öffentliche Registrierung gefunden** — angestrebt war sie laut Bloomberg ab Oktober 2026. Bloomberg berichtete am 18. September von einer angestrebten Bewertung über 50 Mrd. USD, mehr als das Sechsfache des Kaufpreises von rund 7,9 Mrd. USD, den Cameco und Brookfield 2023 zahlten. Anbieter von Nukleartechnik und -dienstleistungen (Sitz Cranberry Township, Pennsylvania), im Besitz von Brookfield Renewable Partners (rund 51%) und Cameco (rund 49%). Vertrag mit der US-Regierung über den Bau von 8–10 Reaktoren, verbunden mit einer Option der Regierung auf einen 8%-Anteil. Lead-Banken Citigroup und Goldman Sachs. Aktienzahl, Preisspanne, Börsenplatz und Termin weiterhin offen.",
+      "points": [
+        "Nur vertraulich eingereicht (31. Juli), öffentlicher S-1 steht aus",
+        "Zielbewertung laut Bloomberg über 50 Mrd. USD",
+        "Eigentümer Brookfield (rund 51%) und Cameco (rund 49%)"
+      ]
+    },
+    {
+      "company": "KNDS",
+      "symbol": "—",
+      "exchange": "Euronext Paris / Xetra",
+      "region": "EU",
+      "ipo_date": "",
+      "price_range": "",
+      "status": "postponed",
+      "note": "VERSCHOBEN: Das Anfang Juli ausgesetzte Dual-Listing Paris/Frankfurt hat weiterhin keinen neuen Termin. Laut Börsen-Zeitung (5. November) hat sich der Bund grundsätzlich mit den deutschen Eigentümerfamilien geeinigt: Die KfW soll 50% übernehmen, laut Finanzkreisen für rund 6,5 Mrd. EUR (offiziell nicht bestätigt). Der Staatseinstieg ist damit vom Börsengang entkoppelt; Deutschland und Frankreich halten dann gleich große Anteile. Ein Börsengang in Frankfurt und Paris bleibt laut Bericht das Ziel, ein Zeitplan wird nicht genannt. Gescheitert war der Sommer-Termin an der Bewertungsvorstellung der Familien (mindestens rund 12 Mrd. EUR) und der schwachen Kursentwicklung von Rüstungswerten. Deutsch-französischer Rüstungskonzern (Leopard 2, Caesar).",
+      "points": [
+        "Börsengang seit Juli ausgesetzt, kein neuer Termin",
+        "Bund übernimmt laut Börsen-Zeitung 50% für rund 6,5 Mrd. EUR",
+        "Listing in Paris/Frankfurt bleibt Ziel, ohne Zeitplan"
       ]
     },
     {
@@ -29,24 +119,9 @@
       "points": [
         "Bei 19 USD gepreist, Handel aber nie aufgenommen",
         "Underwriting-Vertrag nach ausländischer Behördenanfrage aufgelöst",
-        "Kein neuer Termin bekannt"
+        "Stand 30. November kein neuer Anlauf bekannt"
       ],
-      "note": "**ZURÜCKGEZOGEN nach der Bepreisung:** OPay hatte am 29. Oktober 16 Mio. American Depositary Shares am unteren Ende der Spanne von 19–21 USD zu 19 USD platziert (rund 304 Mio. USD, rund 4,0 Mrd. USD Marktwert); der Handel an der NYSE unter OPAY sollte am 30. Oktober beginnen. Noch vor dem ersten Umsatz wurde der Handel ausgesetzt, anschließend lösten OPay und die Konsortialbanken den Underwriting-Vertrag vom 29. Oktober einvernehmlich auf. Grund ist laut Unternehmen eine Anfrage einer nicht genannten ausländischen Aufsichtsbehörde, die für das Kerngeschäft unerheblich sei; der Betrieb laufe normal. Damit entfällt auch die an den IPO gekoppelte Privatplatzierung über bis zu 200 Mio. USD an eine Standard-Bank-Tochter; ein neuer Termin ist nicht bekannt. Afrika-fokussierte Digitalbank- und Fintech-Plattform aus Nigeria (u. a. von SoftBank unterstützt). Frühe Meldungen über ein erfolgtes NYSE-Debüt waren falsch."
-    },
-    {
-      "company": "N4 Group",
-      "symbol": "ALN4",
-      "exchange": "Euronext Growth Paris",
-      "region": "EU",
-      "ipo_date": "2026-10-26",
-      "price_range": "23,81 EUR je Aktie (Festpreis)",
-      "status": "trading",
-      "points": [
-        "Seit 26. Oktober an der Euronext Growth Paris",
-        "Nachfrage 33,1 Mio. EUR — unter dem Basisvolumen",
-        "Fitness- und Sporternährung (u. a. FitnessBoutique)"
-      ],
-      "note": "**Notiert seit 26. Oktober 2026 an der Euronext Growth Paris unter ALN4** — Festpreis 23,81 EUR je Aktie; geplant war ein Angebot von rund 50 Mio. EUR (7 Mio. EUR Kapitalerhöhung, 43 Mio. EUR Verkauf bestehender Aktien), Marktwert zum Ausgabepreis rund 267 Mio. EUR. Laut ABC Bourse lag die Gesamtnachfrage bei 33,1 Mio. EUR, also unter dem Basisvolumen — das endgültige Platzierungsvolumen ist hier nicht bestätigt. Mehrzuteilungsoption und Stabilisierung laufen bis 25. November. Französische Fitness- und Sporternährungsgruppe aus Voiron (14 Marken, u. a. FitnessBoutique). Umsatz im Geschäftsjahr bis 31. März 2026 rund 91,1 Mio. EUR (+31%), EBIT-Marge 17%."
+      "note": "**ZURÜCKGEZOGEN nach der Bepreisung:** OPay hatte am 29. Oktober 16 Mio. American Depositary Shares am unteren Ende der Spanne von 19–21 USD zu 19 USD platziert (rund 304 Mio. USD, rund 4,0 Mrd. USD Marktwert); der Handel an der NYSE unter OPAY sollte am 30. Oktober beginnen. Noch vor dem ersten Umsatz wurde der Handel ausgesetzt, anschließend lösten OPay und die Konsortialbanken den Underwriting-Vertrag vom 29. Oktober einvernehmlich auf. Grund ist laut Unternehmen eine Anfrage einer nicht genannten ausländischen Aufsichtsbehörde, die für das Kerngeschäft unerheblich sei; der Betrieb laufe normal. Damit entfällt auch die an den IPO gekoppelte Privatplatzierung über bis zu 200 Mio. USD an eine Standard-Bank-Tochter; Stand 30. November ist kein neuer Anlauf bekannt. Afrika-fokussierte Digitalbank- und Fintech-Plattform aus Nigeria (u. a. von SoftBank unterstützt). Frühe Meldungen über ein erfolgtes NYSE-Debüt waren falsch."
     },
     {
       "company": "Lycia Therapeutics",
@@ -64,93 +139,19 @@
       "note": "**Notiert seit 23. Oktober 2026 an der Nasdaq unter LYCA** — aufgestocktes Angebot von 17,64 Mio. Aktien (statt 14,7 Mio.) zum oberen Ende der Spanne bei 18 USD, rund 317,5 Mio. USD brutto; Abschluss am 26. Oktober erwartet, Mehrzuteilungsoption über 2,646 Mio. Aktien. Die Aktie eröffnete bei 28,55 USD; Angaben zum Tagesgewinn gehen je nach Quelle und Zeitpunkt auseinander. Biotech-Unternehmen mit Hauptkandidat LCA-0061 gegen IgE bei allergischen Erkrankungen; vorläufige Phase-1-Daten zeigten bei einer kleinen Zahl Probanden eine mittlere maximale IgE-Senkung um 96%. Konsortium Jefferies, TD Cowen, Evercore ISI und Guggenheim Securities."
     },
     {
-      "company": "City Therapeutics",
-      "symbol": "CTY",
-      "exchange": "Nasdaq",
-      "region": "US",
-      "ipo_date": "2026-10-16",
-      "price_range": "gepreist bei 18 USD (Mitte von 17–19 USD), rund 200 Mio. USD",
-      "status": "trading",
-      "note": "**Notiert seit 16. Oktober 2026 an der Nasdaq Global Market unter CTY** — aufgestocktes Angebot von 11,1 Mio. Aktien zu 18 USD (rund 200 Mio. USD brutto), erster Kurs bei 23 USD; Abschluss am 19. Oktober erwartet, Mehrzuteilungsoption über rund 1,67 Mio. Aktien. RNAi-Biotech aus Cambridge, Massachusetts; Hauptprogramme CITY-FXI (thromboembolische Erkrankungen), CITY-RBP4 (Morbus Stargardt und weitere Netzhauterkrankungen) und CITY-TFR2 (Anämie bei chronischen Erkrankungen). Reine Kapitalerhöhung (nur neue Aktien). Konsortium Goldman Sachs, Jefferies, Stifel und Oppenheimer.",
-      "points": [
-        "Seit 16. Oktober an der Nasdaq, erster Kurs 23 USD",
-        "Aufgestocktes Angebot: 11,1 Mio. Aktien",
-        "RNAi-Biotech, Hauptprogramm CITY-FXI gegen Thromboembolien"
-      ]
-    },
-    {
-      "company": "Iambic Therapeutics",
-      "symbol": "IAM",
-      "exchange": "Nasdaq",
-      "region": "US",
-      "ipo_date": "2026-10-15",
-      "price_range": "gepreist bei 16 USD (Mitte von 15–17 USD), rund 150 Mio. USD",
-      "status": "trading",
-      "note": "**Notiert seit 15. Oktober 2026 an der Nasdaq Global Select Market unter IAM** — Bepreisung bei 16 USD je Aktie (Mitte der Spanne), Kurs am ersten Handelstag rund 16% höher bei 18,50 USD; Abschluss des Angebots am 16. Oktober erwartet. Biotech aus San Diego mit KI-gestützter Wirkstoffentwicklung (kleine Moleküle, Schwerpunkt Krebs), u. a. von Nvidia unterstützt; Erlös soll in drei frühe Krebs-Programme fließen. Seit Gründung über 460 Mio. USD privat eingesammelt. Nettoverlust rund 94,3 Mio. USD bei rund 18,3 Mio. USD Kooperationsumsatz in den zwölf Monaten bis 30. Juni 2026. Konsortium J.P. Morgan, Jefferies, BofA Securities und Citi; Mehrzuteilungsoption über 1,4 Mio. Aktien.",
-      "points": [
-        "Seit 15. Oktober an der Nasdaq, erster Handelstag rund +16%",
-        "KI-gestützte Wirkstoffentwicklung gegen Krebs, von Nvidia unterstützt"
-      ]
-    },
-    {
-      "company": "SB Energy",
-      "symbol": "SBE",
-      "exchange": "Nasdaq (geplant)",
-      "region": "US",
-      "ipo_date": "",
-      "price_range": "Ziel 5–7 Mrd. USD Erlös — Spanne offen",
-      "status": "expected",
-      "note": "**Laut The Information auf Dezember oder später verschoben** (Bericht von Ende Oktober); das Management beobachte demnach den Anthropic-IPO, ein starkes Debüt könne ein Listing im Dezember ermöglichen. Stand 3. November ohne Preisspanne oder Termin. Früher hatte eine Quelle von Investing.com betont, der Börsengang laufe nach Plan, die NYT hatte dagegen von zu wenigen Käufern bei über 50 Mrd. USD Bewertung berichtet. Zielerlös laut Berichten 5–7 Mrd. USD. Hauptsorge der Investoren: Ausführungsrisiko, da laut Prospekt noch keine Rechenzentrumskapazität in Betrieb ist, während ein Auftragsbestand von rund 439 Mrd. USD über rund 20 Jahre ab 2028 projiziert wird, größtenteils gebunden an das Ohio-Rechenzentrum für OpenAI. SoftBank-Tochter, die nach dem Listing kontrolliert bleibt; geplante Notierung an der Nasdaq unter SBE.",
-      "points": [
-        "Laut The Information auf Dezember oder später verschoben",
-        "Noch kein Rechenzentrum in Betrieb, Auftragsbestand rund 439 Mrd. USD",
-        "Termin könnte vom Anthropic-Debüt abhängen"
-      ]
-    },
-    {
-      "company": "Nscale",
-      "symbol": "NSCL",
-      "exchange": "NYSE (geplant)",
-      "region": "US",
-      "ipo_date": "",
-      "price_range": "Ziel 30–35 Mrd. USD Bewertung, bis 3 Mrd. USD — Spanne offen",
-      "status": "expected",
-      "note": "Londoner KI-Rechenzentrums-/Neocloud-Betreiber hat am 18. September 2026 die SEC-Registrierung für ein NYSE-Listing unter NSCL eingereicht; **Stand 3. November weiterhin ohne Preisspanne und ohne Termin, kein geänderter S-1 mit Spanne gefunden.** Laut Berichten (u. a. unter Berufung auf Bloomberg, Stand 18. Oktober) hält Nscale an einer Zielbewertung von 30–35 Mrd. USD fest, während einige Investoren auf 16–19 Mrd. USD drängen; das Unternehmen arbeite noch SEC-Kommentare ab und wolle danach mit dem Marketing beginnen. Laut einem internen Memo beziffert Nscale den Auftragsbestand auf über 100 Mrd. USD. Bloomberg hatte zuvor über Probleme am Rechenzentrum im norwegischen Narvik berichtet (Lecks im Kühlsystem, Genehmigungsstreit, Bauverzögerungen, Brand). Partnerschaften mit Nvidia, Microsoft und Anthropic — darunter ein mehrjähriger Compute-Deal mit Anthropic im Volumen von rund 45 Mrd. USD. Umsatz H1 2026 rund 140,6 Mio. USD bei einem Nettoverlust von rund 1,02 Mrd. USD. Konsortium u. a. Goldman Sachs, JPMorgan und Morgan Stanley.",
-      "points": [
-        "S-1 seit 18. September, Preisspanne weiter offen",
-        "Investoren drängen laut Berichten auf 16–19 Mrd. USD Bewertung",
-        "Marketing erst nach Klärung der SEC-Kommentare"
-      ]
-    },
-    {
-      "company": "Westinghouse Electric",
-      "symbol": "—",
-      "exchange": "noch offen (USA)",
-      "region": "US",
-      "ipo_date": "",
-      "price_range": "Zielbewertung über 50 Mrd. USD (kursierend) — Spanne offen",
-      "status": "expected",
-      "note": "Vertrauliche S-1-Einreichung seit 31. Juli 2026; **Stand 3. November noch keine öffentliche Registrierung gefunden** — angestrebt war sie laut Berichten für Oktober 2026. Bloomberg berichtete am 18. September von einer angestrebten Bewertung über 50 Mrd. USD, mehr als das Sechsfache des Kaufpreises von rund 7,9 Mrd. USD, den Cameco und Brookfield 2023 zahlten. Traditionsreicher Anbieter von Nukleartechnik und -dienstleistungen (Sitz Cranberry Township, Pennsylvania), im Besitz von Brookfield Renewable Partners (rund 51%) und Cameco (rund 49%). Vertrag mit der US-Regierung über den Bau von 8–10 Reaktoren, verbunden mit einer Option der Regierung auf einen 8%-Anteil. Lead-Banken Citigroup und Goldman Sachs, daneben CIBC, JPMorgan und RBC im Konsortium. Aktienzahl, Preisspanne und Börsenplatz weiterhin offen.",
-      "points": [
-        "Nur vertraulich eingereicht (31. Juli), öffentlicher S-1 steht aus",
-        "Öffentliche Einreichung war laut Bloomberg ab Oktober angepeilt",
-        "Eigentümer Brookfield (rund 51%) und Cameco (rund 49%)"
-      ]
-    },
-    {
-      "company": "KNDS",
-      "symbol": "—",
-      "exchange": "Euronext Paris / Xetra",
+      "company": "N4 Group",
+      "symbol": "ALN4",
+      "exchange": "Euronext Growth Paris",
       "region": "EU",
-      "ipo_date": "",
-      "price_range": "",
-      "status": "postponed",
-      "note": "VERSCHOBEN, Ausgang weiter offen: Das Anfang Juli (1. Juli) ausgesetzte Dual-Listing Paris/Frankfurt ist Stand 3. November ohne neuen Termin. Laut einem Bloomberg-Bericht vom 5. Oktober (über französische Finanzmedien) verhandeln die deutschen Eigentümer über einen direkten Verkauf von bis zu 40% an den Bund, was einen Börsengang weiter verzögern dürfte; Laut Handelsblatt wollen die deutschen Eigentümerfamilien inzwischen ihren gesamten 50%-Anteil an den Bund verkaufen (nicht offiziell bestätigt). CEO Jean-Paul Alary hatte zuvor gesagt, ein Börsengang 2026 bleibe „noch möglich\", sofern die Marktbedingungen passen. Grund für die Verzögerung bleibt die schwache Kursentwicklung börsennotierter Rüstungswerte (u. a. Rheinmetall) und fehlende Nachfrage bei einer Zielbewertung um rund 12–12,5 Mrd. EUR. Deutsch-französischer Rüstungskonzern (Leopard 2, Caesar) mit Rekord-Auftragsbestand; geplant war eine Platzierung von rund 20% durch den französischen Staat und die Gründerfamilien-Holding Wegmann & Co.",
+      "ipo_date": "2026-10-26",
+      "price_range": "23,81 EUR je Aktie (Festpreis)",
+      "status": "trading",
       "points": [
-        "Börsengang seit 1. Juli ausgesetzt, kein neuer Termin",
-        "Laut Berichten Verkauf deutscher Familienanteile an den Bund im Gespräch",
-        "Geplant war Dual-Listing Paris/Frankfurt mit rund 20% Streubesitz"
-      ]
+        "Seit 26. Oktober an der Euronext Growth Paris",
+        "Nachfrage 33,1 Mio. EUR — unter dem Basisvolumen",
+        "Fitness- und Sporternährung (u. a. FitnessBoutique)"
+      ],
+      "note": "**Notiert seit 26. Oktober 2026 an der Euronext Growth Paris unter ALN4** — Festpreis 23,81 EUR je Aktie; geplant war ein Angebot von rund 50 Mio. EUR (7 Mio. EUR Kapitalerhöhung, 43 Mio. EUR Verkauf bestehender Aktien), Marktwert zum Ausgabepreis rund 267 Mio. EUR. Laut ABC Bourse lag die Gesamtnachfrage bei 33,1 Mio. EUR, also unter dem Basisvolumen — das endgültige Platzierungsvolumen ist hier nicht bestätigt. Die Mehrzuteilungs- und Stabilisierungsfrist endete am 25. November. Französische Fitness- und Sporternährungsgruppe aus Voiron (14 Marken, u. a. FitnessBoutique). Umsatz im Geschäftsjahr bis 31. März 2026 rund 91,1 Mio. EUR (+31%), EBIT-Marge 17%."
     }
   ]
 }
