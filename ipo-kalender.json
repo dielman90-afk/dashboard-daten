@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-12",
-  "summary": "Erneut keine US-IPOs angesetzt, der Dezember könnte ganz ohne Deal bleiben. **Nscale** auf 2027 verschoben; **Anthropic**-Lock-up endet am 15. Dezember.",
-  "headline": "Kuratierter Überblick anstehender Börsengänge in den USA und Europa. Stand Samstag (12. Dezember) — laut Renaissance Capital ist auch für die Woche ab 14. Dezember kein US-IPO angesetzt; der Dezember könnte der erste Monat ganz ohne IPO seit Januar 2016 werden. In den ersten beiden Dezemberwochen preisten nur SPACs (u. a. Research Alliance V, Football Manager SPAC). Die großen Einreicher **American Barrick Gold (ABGC)** und **Core Specialty Insurance (CORE)** haben noch keine Konditionen gesetzt; American Barrick hat am 11. Dezember den S-1 geändert. **Nscale** hat den Börsengang laut Bloomberg (3. Dezember) ins Jahr 2027 verschoben, **DayOne Data Centers** liegt seit 20. November auf Eis; **SB Energy** weiter ohne Spanne, **Westinghouse** weiter nur vertraulich eingereicht. **Anthropic (ANT)** schloss am 10. Dezember bei 116,20 USD (rund 40% über dem Ausgabepreis von 83 USD); am 15. Dezember werden bis zu 303 Mio. Aktien aus der Haltefrist frei. In Deutschland zählt Kirchhoff Consult für 2026 fünf Börsengänge (größter: Vincorion); **KNDS** weiter ohne neuen Termin. Aus Platzgründen (max. 10 Einträge) nicht mehr gelistet: OPay (zurückgezogen, kein neuer Anlauf bekannt), Lycia Therapeutics (LYCA), N4 Group (ALN4). Nicht bestätigte Termine sind als erwartet gekennzeichnet.",
+  "updated": "2026-12-22",
+  "summary": "Weihnachtswoche ohne angesetzte US-IPOs. **LIS Technologies** war am 16. Dezember der erste IPO des Monats; **Anthropic** seit 21. Dezember im Nasdaq-100.",
+  "headline": "Kuratierter Überblick anstehender Börsengänge in den USA und Europa. Stand 22. Dezember — laut Renaissance Capital (18. Dezember) ist für die Weihnachtswoche kein US-IPO angesetzt, kleinere Emittenten könnten noch dazukommen; bis Jahresende dürfte der Markt ruhig bleiben, die Wochenberichte starten wieder Anfang Januar. In der Woche ab 14. Dezember gab es den ersten IPO des Monats: **LIS Technologies (LIS)**, ein Entwickler von Laser-Urananreicherung, platzierte 3,1 Mio. Aktien zu 6 USD (rund 18,6 Mio. USD) und notiert seit 16. Dezember am Nasdaq Capital Market; dazu drei SPACs. Laut Renaissance Capital wird der Dezember — ohne Überraschung — der erste Monat seit August 2024 ohne IPO über 50 Mio. USD. Neu eingereicht haben u. a. die Biotechs Artios Pharma (DDR) und Diagonal Therapeutics (DIAG) mit je geschätzt 100 Mio. USD. Ins Jahr 2027 gehen als große Einreicher **American Barrick Gold (ABGC)** (geschätzt bis 6 Mrd. USD) und **SB Energy (SBE)** (geschätzt 5 Mrd. USD), beide weiter ohne Spanne; **Core Specialty (CORE)** ebenfalls noch ohne Konditionen. **Anthropic (ANT)** ist seit 21. Dezember im Nasdaq-100; die erste Lock-up-Freigabe (bis zu 303 Mio. Aktien) lief am 15. Dezember aus, die nächste ist laut Berichten für 5. Januar 2027 angesetzt. **KNDS:** Der Bund steigt über die KfW mit 50% ein (laut Berichten 6,6 Mrd. EUR); laut Handelsblatt (19. Dezember) hält KNDS am Börsengang fest, ein Termin fehlt. Aus Platzgründen (max. 10 Einträge) nicht mehr gelistet: vVardis (VVVV, seit 13. November an der NYSE), OPay, Lycia Therapeutics (LYCA), N4 Group (ALN4). Nicht bestätigte Termine sind als erwartet gekennzeichnet.",
   "ipos": [
     {
       "company": "Anthropic",
@@ -11,11 +11,26 @@
       "ipo_date": "2026-11-19",
       "price_range": "gepreist bei 83 USD (über Spanne 70–78 USD)",
       "status": "trading",
-      "note": "**Notiert seit 19. November 2026 an der Nasdaq unter ANT.** Am 18. November platzierte Anthropic 980 Mio. Aktien zu 83 USD, über der Spanne von 70–78 USD; Erlös rund 81,3 Mrd. USD — laut Renaissance Capital der größte Börsengang aller Zeiten. Erster Kurs 111,50 USD, Schlusskurs am ersten Tag rund 97 USD. Seitdem stark schwankend (Spanne laut Berichten etwa 74–128 USD); Schlusskurs am 10. Dezember 116,20 USD, rund 40% über dem Ausgabepreis. **Am 15. Dezember endet die erste Haltefrist:** bis zu 303 Mio. Aktien (bis zu 174 Mio. Klasse A, 129 Mio. Klasse N) werden handelbar — eine Obergrenze, keine Verkaufsprognose; weitere Freigaben folgen laut Berichten ab Januar 2027 (Daten uneinheitlich). Aufnahme in die Russell-Indizes nach Handelsschluss am 11. Dezember. KI-Labor hinter Claude.",
+      "note": "**Notiert seit 19. November 2026 an der Nasdaq unter ANT, seit 21. Dezember im Nasdaq-100** (Aufnahme per Fast-Entry-Regel). Am 18. November platzierte Anthropic 980 Mio. Aktien zu 83 USD, über der Spanne von 70–78 USD; Erlös rund 81,3 Mrd. USD — laut Renaissance Capital der größte Börsengang aller Zeiten. Laut CNBC (18. Dezember, vor Handelsschluss) lag die Aktie rund 68% über dem Ausgabepreis und im Dezember 29% im Plus; JPMorgan schätzte die Nachfrage indexgebundener Fonds auf rund 18,7 Mrd. USD (andere Schätzung: 12,7 Mrd. USD). Laut einem Bericht Rekord-Schlusskurs von 129,22 USD am 15. Dezember. **Haltefristen:** Am 15. Dezember wurden bis zu 303 Mio. Aktien handelbar (Obergrenze, keine Verkaufsprognose); laut Prospekt-Auswertungen folgen gestaffelte Freigaben bis 18. November 2027, die nächste am 5. Januar 2027 mit erneut bis zu 303 Mio. Aktien. Die Gründer dürfen frühestens nach den Q1-2027-Zahlen bzw. ab 17. Mai 2027 einen Teil verkaufen. KI-Labor hinter Claude.",
       "points": [
-        "Schluss 10. Dezember: 116,20 USD, rund 40% über Ausgabepreis 83 USD",
-        "15. Dezember: bis zu 303 Mio. Aktien frei aus Lock-up",
-        "Rekord-IPO mit rund 81,3 Mrd. USD Erlös"
+        "Seit 21. Dezember im Nasdaq-100",
+        "Laut CNBC am 18. Dezember rund 68% über Ausgabepreis 83 USD",
+        "Nächste Lock-up-Freigabe 5. Januar: bis zu 303 Mio. Aktien"
+      ]
+    },
+    {
+      "company": "LIS Technologies",
+      "symbol": "LIS",
+      "exchange": "Nasdaq Capital Market",
+      "region": "US",
+      "ipo_date": "2026-12-16",
+      "price_range": "gepreist bei 6 USD (Mitte der Spanne)",
+      "status": "trading",
+      "note": "**Notiert seit 16. Dezember 2026 am Nasdaq Capital Market unter LIS** — der erste IPO im Dezember. 3,1 Mio. Aktien zu 6 USD (laut Renaissance Capital Mitte der Spanne), rund 18,6 Mio. USD brutto, Abschluss am 17. Dezember; Mehrzuteilungsoption über 465.000 Aktien. Bookrunner Titan Partners, Co-Manager Northland. Sehr schwankungsfreudig: erster Kurs rund 6,50 USD, am 18. Dezember zeitweise rund 14,65 USD, am 21. Dezember laut Seeking Alpha fast 16% Minus auf rund 11,78 USD. Entwickelt ein laserbasiertes Urananreicherungsverfahren (CRISLA), Labortests in Oak Ridge (Tennessee); Pilotanlage um 2030, kommerzielle Anlage um 2033 geplant — abhängig von Finanzierung und NRC-Lizenz.",
+      "points": [
+        "Erster IPO im Dezember: 3,1 Mio. Aktien zu 6 USD, rund 18,6 Mio. USD",
+        "Stark schwankend: 21. Dezember rund 11,78 USD",
+        "Laser-Urananreicherung, kommerzielle Anlage erst um 2033 geplant"
       ]
     },
     {
@@ -26,11 +41,11 @@
       "ipo_date": "",
       "price_range": "Spanne und Aktienzahl offen",
       "status": "expected",
-      "note": "Abspaltung der nordamerikanischen Goldminen von **Barrick Mining** (u. a. Nevada Gold Mines, Pueblo Viejo, Projekt Fourmile). S-1 am 10. November 2026 öffentlich eingereicht, **geänderter S-1/A am 11. Dezember** — weiterhin ohne Aktienzahl und Preisspanne. Barrick bleibt nach dem Angebot Mehrheitseigner; der Nettoerlös soll an Barrick fließen und an deren Aktionäre zurückgegeben werden. Vor Abschluss Sitzverlegung von Delaware nach Nevada geplant. Konsortium u. a. Goldman Sachs, BofA Securities, Citigroup und RBC. Laut Renaissance Capital zählt ABGC zu den großen Einreichern, die starten könnten, aber noch keine Konditionen gesetzt haben. Termin nicht bestätigt.",
+      "note": "Abspaltung der nordamerikanischen Goldminen von **Barrick Mining** (u. a. Nevada Gold Mines, Pueblo Viejo, Projekt Fourmile). S-1 am 10. November 2026 öffentlich eingereicht, **geänderter S-1/A am 11. Dezember** — weiterhin ohne Aktienzahl und Preisspanne. Barrick bleibt nach dem Angebot Mehrheitseigner; der Nettoerlös soll an Barrick fließen und an deren Aktionäre zurückgegeben werden. Vor Abschluss Sitzverlegung von Delaware nach Nevada geplant. Konsortium u. a. Goldman Sachs, BofA Securities, Citigroup und RBC. Laut Renaissance Capital (18. Dezember) einer der großen Einreicher, die ins Jahr 2027 gehen, geschätztes Volumen bis 6 Mrd. USD (Schätzung von Renaissance, nicht vom Unternehmen). Berichte nennen Anfang 2027 als Ziel. Termin nicht bestätigt.",
       "points": [
-        "Geänderter S-1 am 11. Dezember, weiter ohne Spanne",
-        "Abspaltung von Barrick: Nevada Gold Mines, Pueblo Viejo",
-        "Erlös geht an Barrick, das Mehrheitseigner bleibt"
+        "Geht ohne Spanne ins Jahr 2027, Ziel laut Berichten Anfang 2027",
+        "Renaissance schätzt bis 6 Mrd. USD Volumen",
+        "Abspaltung von Barrick: Nevada Gold Mines, Pueblo Viejo"
       ]
     },
     {
@@ -41,11 +56,11 @@
       "ipo_date": "",
       "price_range": "Spanne und Aktienzahl offen",
       "status": "expected",
-      "note": "Spezialversicherer für gewerbliche Sach- und Haftpflichtrisiken aus Cincinnati (gegründet 2020). S-1 am 16. November 2026 eingereicht, Ticker CORE an der NYSE; Aktienzahl und Preisspanne noch offen. **Reines Umplatzierungs-IPO:** Das Unternehmen verkauft keine Aktien und erhält keinen Erlös, verkaufen sollen Altaktionäre (u. a. Cavello Bay Reinsurance, Aquiline). Bruttoprämien rund 4,8 Mrd. USD in den zwölf Monaten bis 30. September, Schaden-Kosten-Quote in den ersten neun Monaten 93% (Vorjahr 98,2%), Nettoprämien rückläufig. Lead-Banken J.P. Morgan und Goldman Sachs. Laut Renaissance Capital noch ohne Konditionen. Termin nicht bestätigt.",
+      "note": "Spezialversicherer für gewerbliche Sach- und Haftpflichtrisiken aus Cincinnati (gegründet 2020). S-1 am 16. November 2026 eingereicht, Ticker CORE an der NYSE; Aktienzahl und Preisspanne noch offen. **Reines Umplatzierungs-IPO:** Das Unternehmen verkauft keine Aktien und erhält keinen Erlös, verkaufen sollen Altaktionäre (u. a. Cavello Bay Reinsurance, Aquiline). Bruttoprämien rund 4,8 Mrd. USD in den zwölf Monaten bis 30. September, Schaden-Kosten-Quote in den ersten neun Monaten 93% (Vorjahr 98,2%), Nettoprämien rückläufig. Lead-Banken J.P. Morgan und Goldman Sachs. Renaissance Capital schätzt das Volumen auf rund 250 Mio. USD. Stand 22. Dezember kein geänderter S-1 mit Konditionen gefunden. Termin nicht bestätigt.",
       "points": [
-        "S-1 seit 16. November, Spanne noch offen",
+        "S-1 seit 16. November, weiter keine Spanne",
         "Nur Altaktionäre verkaufen, kein Erlös fürs Unternehmen",
-        "Bruttoprämien rund 4,8 Mrd. USD, Schaden-Kosten-Quote 93%"
+        "Renaissance schätzt rund 250 Mio. USD Volumen"
       ]
     },
     {
@@ -56,11 +71,11 @@
       "ipo_date": "",
       "price_range": "Ziel 5–7 Mrd. USD Erlös — Spanne offen",
       "status": "expected",
-      "note": "**Dritte S-1-Änderung am 19. November 2026, weiterhin ohne Preisspanne und Aktienzahl.** Neue Neunmonatszahlen: Umsatz rund 177,1 Mio. USD, den Aktionären zurechenbarer Nettoverlust rund 1,91 Mrd. USD (Vorjahr 440 Mio. USD), laut Berichten getrieben durch Belastungen aus OpenAI-Optionsscheinen. Nvidia will in einer Privatplatzierung für 1,5 Mrd. USD stimmrechtslose Aktien zum IPO-Preis kaufen und hat weitere 1,5 Mrd. USD zu 90% des IPO-Preises vorausbezahlt. Laut The Information (Ende Oktober) auf Dezember oder später verschoben, das Management beobachtete den Anthropic-IPO als Test. Auftragsbestand rund 439 Mrd. USD, das Rechenzentrumsgeschäft erzielt aber noch keine nennenswerten Umsätze. SoftBank-Tochter, geplanter Ticker SBE. Stand 12. Dezember keine neue Änderung mit Preisspanne gefunden. Termin nicht bestätigt.",
+      "note": "**Dritte S-1-Änderung am 19. November 2026, weiterhin ohne Preisspanne und Aktienzahl.** Neue Neunmonatszahlen: Umsatz rund 177,1 Mio. USD, den Aktionären zurechenbarer Nettoverlust rund 1,91 Mrd. USD (Vorjahr 440 Mio. USD), laut Berichten getrieben durch Belastungen aus OpenAI-Optionsscheinen. Nvidia will in einer Privatplatzierung für 1,5 Mrd. USD stimmrechtslose Aktien zum IPO-Preis kaufen und hat weitere 1,5 Mrd. USD zu 90% des IPO-Preises vorausbezahlt. Laut The Information (Ende Oktober) auf Dezember oder später verschoben, das Management beobachtete den Anthropic-IPO als Test. Auftragsbestand rund 439 Mrd. USD, das Rechenzentrumsgeschäft erzielt aber noch keine nennenswerten Umsätze. SoftBank-Tochter, geplanter Ticker SBE. Laut IFR wurde der Start wegen Bewertungs-Widerstand der Investoren verschoben; Renaissance Capital (18. Dezember) zählt SBE zu den großen Einreichern, die ins Jahr 2027 gehen (geschätzt 5 Mrd. USD). Stand 22. Dezember keine Änderung mit Preisspanne gefunden. Termin nicht bestätigt.",
       "points": [
-        "Letzter geänderter S-1 am 19. November, weiter ohne Spanne",
-        "Neun Monate: 1,91 Mrd. USD Verlust, Nvidia will 3 Mrd. USD investieren",
-        "Kein Termin; US-IPO-Kalender im Dezember leer"
+        "Geht ohne Spanne ins Jahr 2027 (Renaissance: rund 5 Mrd. USD)",
+        "Start laut IFR wegen Bewertungsbedenken verschoben",
+        "Neun Monate: 1,91 Mrd. USD Verlust, Nvidia will 3 Mrd. USD investieren"
       ]
     },
     {
@@ -101,9 +116,9 @@
       "ipo_date": "",
       "price_range": "Zielbewertung über 50 Mrd. USD (kursierend) — Spanne offen",
       "status": "expected",
-      "note": "Vertrauliche S-1-Einreichung seit 31. Juli 2026; **Stand 12. Dezember keine öffentliche Registrierung gefunden** — angestrebt war sie laut Bloomberg ab Oktober 2026. Bloomberg berichtete am 18. September von einer angestrebten Bewertung über 50 Mrd. USD, mehr als das Sechsfache des Kaufpreises von rund 7,9 Mrd. USD, den Cameco und Brookfield 2023 zahlten. Anbieter von Nukleartechnik und -dienstleistungen (Sitz Cranberry Township, Pennsylvania), im Besitz von Brookfield Renewable Partners (rund 51%) und Cameco (rund 49%). Vertrag mit der US-Regierung über den Bau von 8–10 Reaktoren, verbunden mit einer Option der Regierung auf einen 8%-Anteil. Lead-Banken Citigroup und Goldman Sachs. Aktienzahl, Preisspanne, Börsenplatz und Termin weiterhin offen.",
+      "note": "Vertrauliche S-1-Einreichung seit 31. Juli 2026; **Stand 22. Dezember keine öffentliche Registrierung gefunden** — angestrebt war sie laut Bloomberg ab Oktober 2026. Bloomberg berichtete am 18. September von einer angestrebten Bewertung über 50 Mrd. USD, mehr als das Sechsfache des Kaufpreises von rund 7,9 Mrd. USD, den Cameco und Brookfield 2023 zahlten. Anbieter von Nukleartechnik und -dienstleistungen (Sitz Cranberry Township, Pennsylvania), im Besitz von Brookfield Renewable Partners (rund 51%) und Cameco (rund 49%). Vertrag mit der US-Regierung über den Bau von 8–10 Reaktoren, verbunden mit einer Option der Regierung auf einen 8%-Anteil. Lead-Banken Citigroup und Goldman Sachs. Aktienzahl, Preisspanne, Börsenplatz und Termin weiterhin offen.",
       "points": [
-        "Nur vertraulich eingereicht (31. Juli), öffentlicher S-1 steht aus",
+        "Nur vertraulich eingereicht (31. Juli), Stand Dezember kein öffentlicher S-1",
         "Zielbewertung laut Bloomberg über 50 Mrd. USD",
         "Eigentümer Brookfield (rund 51%) und Cameco (rund 49%)"
       ]
@@ -116,11 +131,11 @@
       "ipo_date": "",
       "price_range": "",
       "status": "postponed",
-      "note": "VERSCHOBEN: Das Anfang Juli ausgesetzte Dual-Listing Paris/Frankfurt hat weiterhin keinen neuen Termin. Laut Börsen-Zeitung (5. November) hat sich der Bund grundsätzlich mit den deutschen Eigentümerfamilien geeinigt: Die KfW soll 50% übernehmen, laut Finanzkreisen für rund 6,5 Mrd. EUR (offiziell nicht bestätigt). Der Staatseinstieg ist damit vom Börsengang entkoppelt; Deutschland und Frankreich halten dann gleich große Anteile. Ein Börsengang in Frankfurt und Paris bleibt laut Bericht das Ziel, ein Zeitplan wird nicht genannt. Gescheitert war der Sommer-Termin an der Bewertungsvorstellung der Familien (mindestens rund 12 Mrd. EUR) und der schwachen Kursentwicklung von Rüstungswerten. Deutsch-französischer Rüstungskonzern (Leopard 2, Caesar).",
+      "note": "VERSCHOBEN: Das Anfang Juli ausgesetzte Dual-Listing Paris/Frankfurt hat weiterhin keinen neuen Termin. Laut Berichten vom 18. Dezember übernimmt der Bund über die KfW 50% an KNDS für rund 6,6 Mrd. EUR; Deutschland und Frankreich halten dann gleich große Anteile. Laut Handelsblatt (19. Dezember) hält KNDS trotz des Staatseinstiegs am Börsengang fest — Verwaltungsratschef Tom Enders: sobald die Marktbedingungen es zulassen und die Eigentümer es beschließen. Andere Berichte sehen den Börsengang vorerst auf Eis. Gescheitert war der Sommer-Termin an der Bewertungsvorstellung der Familien (mindestens rund 12 Mrd. EUR) und der schwachen Kursentwicklung von Rüstungswerten. Deutsch-französischer Rüstungskonzern (Leopard 2, Caesar).",
       "points": [
-        "Börsengang seit Juli ausgesetzt, Stand Dezember kein neuer Termin",
-        "Bund übernimmt laut Börsen-Zeitung 50% für rund 6,5 Mrd. EUR",
-        "Listing in Paris/Frankfurt bleibt Ziel, ohne Zeitplan"
+        "Bund steigt über KfW mit 50% ein (rund 6,6 Mrd. EUR)",
+        "KNDS hält laut Handelsblatt am Börsengang fest, ohne Termin",
+        "Seit Juli ausgesetzt; Paris/Frankfurt bleibt Ziel"
       ]
     },
     {
@@ -136,21 +151,6 @@
         "Seit 13. November an der Nasdaq, erster Handelstag +68%",
         "Rund 175 Mio. USD plus 50 Mio. USD Privatplatzierung an Sanofi",
         "Hauptkandidat WIN378 (Anti-TSLP) gegen Asthma und COPD"
-      ]
-    },
-    {
-      "company": "vVardis",
-      "symbol": "VVVV",
-      "exchange": "NYSE",
-      "region": "US",
-      "ipo_date": "2026-11-13",
-      "price_range": "gepreist bei 18 USD (unter Spanne 21–24 USD)",
-      "status": "trading",
-      "note": "**Notiert seit 13. November 2026 an der NYSE unter VVVV** — rund 9,72 Mio. Aktien zu 18 USD, deutlich unter der Spanne von 21–24 USD (mehr Aktien, aber niedrigerer Preis), rund 175 Mio. USD brutto. Die Aktie eröffnete rund 22% unter dem Ausgabepreis und gehört damit zu den schwächsten Debüts des Jahres; am 18. November notierte sie bei rund 15,39 USD. Schweizer Dental-Unternehmen (gegründet 2020) mit Curodont, einer nicht-invasiven Behandlung von Karies im Frühstadium; Umsatz mit Curodont Repair Fluoride Plus in den ersten neun Monaten +112%. Konsortium Goldman Sachs, J.P. Morgan und UBS.",
-      "points": [
-        "Unter der Spanne bei 18 USD gepreist, rund 175 Mio. USD",
-        "Erster Kurs rund 22% unter Ausgabepreis",
-        "Schweizer Dental-Firma, Produkt Curodont gegen frühe Karies"
       ]
     }
   ]
