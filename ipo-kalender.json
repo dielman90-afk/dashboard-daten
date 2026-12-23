@@ -16,7 +16,9 @@
         "Seit 21. Dezember im Nasdaq-100",
         "Laut CNBC am 18. Dezember rund 68% über Ausgabepreis 83 USD",
         "Nächste Lock-up-Freigabe 5. Januar: bis zu 303 Mio. Aktien"
-      ]
+      ],
+      "taetigkeit": "KI-Labor hinter Claude",
+      "volumen": "rund 81,3 Mrd. USD"
     },
     {
       "company": "LIS Technologies",
@@ -31,7 +33,9 @@
         "Erster IPO im Dezember: 3,1 Mio. Aktien zu 6 USD, rund 18,6 Mio. USD",
         "Stark schwankend: 21. Dezember rund 11,78 USD",
         "Laser-Urananreicherung, kommerzielle Anlage erst um 2033 geplant"
-      ]
+      ],
+      "taetigkeit": "Urananreicherung mit Lasern",
+      "volumen": "rund 18,6 Mio. USD"
     },
     {
       "company": "American Barrick Gold",
@@ -46,7 +50,9 @@
         "Geht ohne Spanne ins Jahr 2027, Ziel laut Berichten Anfang 2027",
         "Renaissance schätzt bis 6 Mrd. USD Volumen",
         "Abspaltung von Barrick: Nevada Gold Mines, Pueblo Viejo"
-      ]
+      ],
+      "taetigkeit": "Goldminen in Nordamerika, Abspaltung von Barrick",
+      "volumen": "bis 6 Mrd. USD (Schätzung)"
     },
     {
       "company": "Core Specialty Insurance",
@@ -61,7 +67,9 @@
         "S-1 seit 16. November, weiter keine Spanne",
         "Nur Altaktionäre verkaufen, kein Erlös fürs Unternehmen",
         "Renaissance schätzt rund 250 Mio. USD Volumen"
-      ]
+      ],
+      "taetigkeit": "Versichert besondere Risiken von Firmen",
+      "volumen": "rund 250 Mio. USD (Schätzung)"
     },
     {
       "company": "SB Energy",
@@ -76,7 +84,9 @@
         "Geht ohne Spanne ins Jahr 2027 (Renaissance: rund 5 Mrd. USD)",
         "Start laut IFR wegen Bewertungsbedenken verschoben",
         "Neun Monate: 1,91 Mrd. USD Verlust, Nvidia will 3 Mrd. USD investieren"
-      ]
+      ],
+      "taetigkeit": "Energie und Rechenzentren, Tochter von SoftBank",
+      "volumen": "rund 5 Mrd. USD (Schätzung)"
     },
     {
       "company": "Nscale",
@@ -91,7 +101,9 @@
         "Laut Bloomberg auf 2027 verschoben, März als mögliches Fenster",
         "Braucht mindestens 30 Mrd. USD für Anthropic-Rechenzentrum",
         "Investoren sahen nur 16–19 Mrd. USD statt über 30 Mrd. USD Bewertung"
-      ]
+      ],
+      "taetigkeit": "Rechenzentren für KI, aus London",
+      "volumen": "noch offen"
     },
     {
       "company": "DayOne Data Centers",
@@ -106,7 +118,9 @@
         "US-IPO seit 20. November auf Eis (Bloomberg)",
         "Geplant waren bis zu 5 Mrd. USD, später 2,5–3 Mrd. USD",
         "Neuer Anlauf 2027 möglich, nicht entschieden"
-      ]
+      ],
+      "taetigkeit": "Rechenzentren in Südostasien",
+      "volumen": "2,5–3 Mrd. USD im Gespräch"
     },
     {
       "company": "Westinghouse Electric",
@@ -121,7 +135,9 @@
         "Nur vertraulich eingereicht (31. Juli), Stand Dezember kein öffentlicher S-1",
         "Zielbewertung laut Bloomberg über 50 Mrd. USD",
         "Eigentümer Brookfield (rund 51%) und Cameco (rund 49%)"
-      ]
+      ],
+      "taetigkeit": "Technik und Service für Kernkraftwerke",
+      "volumen": "noch offen"
     },
     {
       "company": "KNDS",
@@ -136,7 +152,9 @@
         "Bund steigt über KfW mit 50% ein (rund 6,6 Mrd. EUR)",
         "KNDS hält laut Handelsblatt am Börsengang fest, ohne Termin",
         "Seit Juli ausgesetzt; Paris/Frankfurt bleibt Ziel"
-      ]
+      ],
+      "taetigkeit": "Rüstungskonzern, baut den Panzer Leopard 2",
+      "volumen": "noch offen"
     },
     {
       "company": "Windward Bio",
@@ -151,7 +169,9 @@
         "Seit 13. November an der Nasdaq, erster Handelstag +68%",
         "Rund 175 Mio. USD plus 50 Mio. USD Privatplatzierung an Sanofi",
         "Hauptkandidat WIN378 (Anti-TSLP) gegen Asthma und COPD"
-      ]
+      ],
+      "taetigkeit": "Biotech gegen Asthma und Lungenkrankheiten",
+      "volumen": "rund 175 Mio. USD"
     }
   ]
 }
