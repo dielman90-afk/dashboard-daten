@@ -1,56 +1,52 @@
 {
-  "updated": "2026-12-21",
-  "score": 47,
-  "label": "Neutral",
+  "updated": "2026-12-22",
+  "score": 40,
+  "label": "Angst",
   "komponenten": [
     {
       "id": "momentum",
       "name": "Kursmomentum",
       "beschreibung": "S&P 500 gegenüber seinem 125-Tage-Durchschnitt",
-      "score": 16,
-      "wert_text": "-2,6 % zum Schnitt"
+      "score": 14,
+      "wert_text": "-3,0 % zum Schnitt"
     },
     {
       "id": "staerke",
       "name": "Kursstärke",
       "beschreibung": "Lage des S&P 500 zwischen 52-Wochen-Tief und -Hoch",
-      "score": 13,
-      "wert_text": "68 % der Spanne"
+      "score": 12,
+      "wert_text": "66 % der Spanne"
     },
     {
       "id": "volatilitaet",
       "name": "Volatilität",
       "beschreibung": "VIX gegenüber seinem 50-Tage-Durchschnitt (hoch = Angst)",
-      "score": 90,
-      "wert_text": "-20 % zum Schnitt"
+      "score": 88,
+      "wert_text": "-18 % zum Schnitt"
     },
     {
       "id": "absicherung",
       "name": "Absicherung",
       "beschreibung": "VIX gegenüber dem 3-Monats-VIX: Nachfrage nach kurzfristigem Schutz",
-      "score": 65,
-      "wert_text": "Verhältnis 0,85"
+      "score": 60,
+      "wert_text": "Verhältnis 0,86"
     },
     {
       "id": "ramsch",
       "name": "Ramschanleihen",
       "beschreibung": "Risikoaufschlag für Hochzinsanleihen (niedrig = Gier)",
       "score": 8,
-      "wert_text": "3,57 Pp. Aufschlag"
+      "wert_text": "3,58 Pp. Aufschlag"
     },
     {
       "id": "hafen",
       "name": "Sicherer Hafen",
       "beschreibung": "Aktien gegen Staatsanleihen, Rendite der letzten 20 Handelstage",
-      "score": 93,
-      "wert_text": "+7,1 Pp. für Aktien"
+      "score": 61,
+      "wert_text": "+1,9 Pp. für Aktien"
     }
   ],
   "historie": [
-    {
-      "d": "2025-12-09",
-      "v": 58
-    },
     {
       "d": "2025-12-10",
       "v": 66
@@ -1086,6 +1082,10 @@
     {
       "d": "2026-12-21",
       "v": 47
+    },
+    {
+      "d": "2026-12-22",
+      "v": 40
     }
   ],
   "basis": {
