@@ -1,0 +1,685 @@
+{
+  "updated": "2026-12-24",
+  "quelle": "Pflichtmeldungen an die US-Boersenaufsicht SEC (10-Q, 10-K, 13F)",
+  "f13": {
+    "dateien": [
+      "https://www.sec.gov/files/datastandardsinnovation/data/form-13f-data-sets/01sep2026-30nov2026_form13f.zip",
+      "https://www.sec.gov/files/datastandardsinnovation/data/form-13f-data-sets/01jun2026-31aug2026_form13f.zip"
+    ],
+    "ohne": [
+      "XOM"
+    ]
+  },
+  "aktien": {
+    "V": {
+      "C": {
+        "stufe": "schwach",
+        "text": "Gewinn je Aktie +22 % und Umsatz +13 % zum Vorjahresquartal. Nötig sind jeweils 25 %.",
+        "bis": "2026-09-30"
+      },
+      "A": {
+        "stufe": "schwach",
+        "text": "Gewinn je Aktie drei Jahre in Folge gestiegen, im Schnitt +14 % pro Jahr. Eigenkapitalrendite 65 %. Nötig: im Schnitt 25 % pro Jahr.",
+        "bis": "2026-09-30"
+      },
+      "S": {
+        "stufe": "erfuellt",
+        "text": "3,3 % weniger Aktien als vor einem Jahr, Rückkäufe für 20,5 Mrd. USD von Oktober 2025 bis September 2026.",
+        "bis": "2026-09-30"
+      },
+      "gemeldet": "2026-11-05",
+      "I": {
+        "stufe": "erfuellt",
+        "text": "4.646 Großanleger halten die Aktie, 80 mehr als im Vorquartal (Stand 30. September 2026).",
+        "bis": "2026-09-30"
+      }
+    },
+    "MA": {
+      "C": {
+        "stufe": "schwach",
+        "text": "Gewinn je Aktie +22 % und Umsatz +14 % zum Vorjahresquartal. Nötig sind jeweils 25 %.",
+        "bis": "2026-09-30"
+      },
+      "A": {
+        "stufe": "schwach",
+        "text": "Gewinn je Aktie drei Jahre in Folge gestiegen, im Schnitt +17 % pro Jahr. Eigenkapitalrendite über 100 %. Nötig: im Schnitt 25 % pro Jahr.",
+        "bis": "2025-12-31"
+      },
+      "S": {
+        "stufe": "erfuellt",
+        "text": "3,2 % weniger Aktien als vor einem Jahr, Rückkäufe für 11,9 Mrd. USD von Januar bis September 2026.",
+        "bis": "2026-09-30"
+      },
+      "gemeldet": "2026-10-29",
+      "I": {
+        "stufe": "erfuellt",
+        "text": "3.734 Großanleger halten die Aktie, 121 mehr als im Vorquartal (Stand 30. September 2026).",
+        "bis": "2026-09-30"
+      }
+    },
+    "PLMR": {
+      "C": {
+        "stufe": "erfuellt",
+        "text": "Gewinn je Aktie +29 % und Umsatz +58 % zum Vorjahresquartal.",
+        "bis": "2026-09-30"
+      },
+      "A": {
+        "stufe": "erfuellt",
+        "text": "Gewinn je Aktie drei Jahre in Folge gestiegen, im Schnitt +53 % pro Jahr. Eigenkapitalrendite 21 %.",
+        "bis": "2025-12-31"
+      },
+      "S": {
+        "stufe": "erfuellt",
+        "text": "1,6 % weniger Aktien als vor einem Jahr, Rückkäufe für 73 Mio. USD von Januar bis September 2026.",
+        "bis": "2026-09-30"
+      },
+      "gemeldet": "2026-11-06",
+      "I": {
+        "stufe": "erfuellt",
+        "text": "369 Großanleger halten die Aktie, 25 mehr als im Vorquartal (Stand 30. September 2026).",
+        "bis": "2026-09-30"
+      }
+    },
+    "REGN": {
+      "C": {
+        "stufe": "erfuellt",
+        "text": "Gewinn je Aktie +36 % und Umsatz +36 % zum Vorjahresquartal.",
+        "bis": "2026-09-30"
+      },
+      "A": {
+        "stufe": "nicht",
+        "text": "Gewinn je Aktie in den letzten drei Jahren: −9 %, +10 %, +8 %. Eigenkapitalrendite 14 %. Nötig: jedes Jahr ein Plus, im Schnitt 25 % pro Jahr und 17 % Eigenkapitalrendite.",
+        "bis": "2025-12-31"
+      },
+      "S": {
+        "stufe": "erfuellt",
+        "text": "1,5 % weniger Aktien als vor einem Jahr, Rückkäufe für 2,4 Mrd. USD von Januar bis September 2026.",
+        "bis": "2026-09-30"
+      },
+      "gemeldet": "2026-10-30",
+      "I": {
+        "stufe": "erfuellt",
+        "text": "1.445 Großanleger halten die Aktie, 105 mehr als im Vorquartal (Stand 30. September 2026).",
+        "bis": "2026-09-30"
+      }
+    },
+    "CSCO": {
+      "C": {
+        "stufe": "erfuellt",
+        "text": "Gewinn je Aktie +58 % und Umsatz +24 % zum Vorjahresquartal. Der Umsatz wächst seit drei Quartalen immer schneller.",
+        "bis": "2026-10-24"
+      },
+      "A": {
+        "stufe": "nicht",
+        "text": "Gewinn je Aktie in den letzten drei Jahren: −17 %, +0 %, +31 %. Eigenkapitalrendite 26 %. Nötig: jedes Jahr ein Plus und im Schnitt 25 % pro Jahr.",
+        "bis": "2026-07-25"
+      },
+      "S": {
+        "stufe": "schwach",
+        "text": "Aktienzahl fast unverändert (−0,4 % zum Vorjahr), Rückkäufe für 2,0 Mrd. USD von August bis Oktober 2026.",
+        "bis": "2026-10-24"
+      },
+      "gemeldet": "2026-11-17",
+      "I": {
+        "stufe": "schwach",
+        "text": "4.073 Großanleger halten die Aktie, 2 mehr als im Vorquartal (Stand 30. September 2026).",
+        "bis": "2026-09-30"
+      }
+    },
+    "FROG": {
+      "C": {
+        "stufe": "schwach",
+        "text": "Aus Verlust wurde Gewinn, Umsatz +31 %.",
+        "bis": "2026-09-30"
+      },
+      "A": {
+        "stufe": "nicht",
+        "text": "In den letzten Geschäftsjahren gab es auch Verluste.",
+        "bis": "2025-12-31"
+      },
+      "S": {
+        "stufe": "nicht",
+        "text": "10,4 % mehr Aktien als vor einem Jahr, das verteilt den Gewinn auf mehr Aktien.",
+        "bis": "2026-09-30"
+      },
+      "gemeldet": "2026-11-06",
+      "I": {
+        "stufe": "erfuellt",
+        "text": "457 Großanleger halten die Aktie, 42 mehr als im Vorquartal (Stand 30. September 2026).",
+        "bis": "2026-09-30"
+      }
+    },
+    "AMGN": {
+      "C": {
+        "stufe": "schwach",
+        "text": "Gewinn je Aktie +19 % und Umsatz +8 % zum Vorjahresquartal. Nötig sind jeweils 25 %.",
+        "bis": "2026-09-30"
+      },
+      "A": {
+        "stufe": "nicht",
+        "text": "Gewinn je Aktie in den letzten drei Jahren: +3 %, −40 %, +88 %. Eigenkapitalrendite 89 %. Nötig: jedes Jahr ein Plus und im Schnitt 25 % pro Jahr.",
+        "bis": "2025-12-31"
+      },
+      "S": {
+        "stufe": "schwach",
+        "text": "Aktienzahl fast unverändert (+0,7 % zum Vorjahr).",
+        "bis": "2026-09-30"
+      },
+      "gemeldet": "2026-11-04",
+      "I": {
+        "stufe": "erfuellt",
+        "text": "3.298 Großanleger halten die Aktie, 148 mehr als im Vorquartal (Stand 30. September 2026).",
+        "bis": "2026-09-30"
+      }
+    },
+    "ANET": {
+      "C": {
+        "stufe": "erfuellt",
+        "text": "Gewinn je Aktie +82 % und Umsatz +58 % zum Vorjahresquartal.",
+        "bis": "2026-09-30"
+      },
+      "A": {
+        "stufe": "erfuellt",
+        "text": "Gewinn je Aktie drei Jahre in Folge gestiegen, im Schnitt +37 % pro Jahr. Eigenkapitalrendite 28 %.",
+        "bis": "2025-12-31"
+      },
+      "S": {
+        "stufe": "schwach",
+        "text": "Aktienzahl fast unverändert (+0,1 % zum Vorjahr).",
+        "bis": "2026-09-30"
+      },
+      "gemeldet": "2026-11-04",
+      "I": {
+        "stufe": "erfuellt",
+        "text": "2.406 Großanleger halten die Aktie, 161 mehr als im Vorquartal (Stand 30. September 2026).",
+        "bis": "2026-09-30"
+      }
+    },
+    "MSI": {
+      "C": {
+        "stufe": "nicht",
+        "text": "Gewinn je Aktie −8 % und Umsatz +12 % zum Vorjahresquartal. Nötig sind jeweils 25 %.",
+        "bis": "2026-10-03"
+      },
+      "A": {
+        "stufe": "nicht",
+        "text": "Gewinn je Aktie in den letzten drei Jahren: +25 %, −7 %, +38 %. Eigenkapitalrendite 89 %. Nötig: jedes Jahr ein Plus und im Schnitt 25 % pro Jahr.",
+        "bis": "2025-12-31"
+      },
+      "S": {
+        "stufe": "schwach",
+        "text": "Aktienzahl fast unverändert (−0,9 % zum Vorjahr), Rückkäufe für 543 Mio. USD von Januar bis September 2026.",
+        "bis": "2026-10-03"
+      },
+      "gemeldet": "2026-11-04",
+      "I": {
+        "stufe": "erfuellt",
+        "text": "1.509 Großanleger halten die Aktie, 36 mehr als im Vorquartal (Stand 30. September 2026).",
+        "bis": "2026-09-30"
+      }
+    },
+    "BOX": {
+      "C": {
+        "stufe": "schwach",
+        "text": "Gewinn je Aktie +220 % und Umsatz +11 % zum Vorjahresquartal. Nötig sind beim Umsatz 25 %.",
+        "bis": "2026-10-31"
+      },
+      "A": {
+        "stufe": "nicht",
+        "text": "Gewinn je Aktie in den letzten drei Jahren: +1017 %, +103 %, −57 %. Eigenkapital negativ, Rendite nicht messbar. Nötig: jedes Jahr ein Plus und 17 % Eigenkapitalrendite.",
+        "bis": "2026-01-31"
+      },
+      "S": {
+        "stufe": "erfuellt",
+        "text": "4,1 % weniger Aktien als vor einem Jahr, Rückkäufe für 214 Mio. USD von Februar bis Oktober 2026.",
+        "bis": "2026-10-31"
+      },
+      "gemeldet": "2026-12-02",
+      "I": {
+        "stufe": "erfuellt",
+        "text": "427 Großanleger halten die Aktie, 27 mehr als im Vorquartal (Stand 30. September 2026).",
+        "bis": "2026-09-30"
+      }
+    },
+    "VCEL": {
+      "C": {
+        "stufe": "erfuellt",
+        "text": "Gewinn je Aktie +170 % und Umsatz +26 % zum Vorjahresquartal.",
+        "bis": "2026-09-30"
+      },
+      "A": {
+        "stufe": "nicht",
+        "text": "In den letzten Geschäftsjahren gab es auch Verluste, aber jedes Jahr war besser als das davor.",
+        "bis": "2025-12-31"
+      },
+      "S": {
+        "stufe": "schwach",
+        "text": "2,0 % mehr Aktien als vor einem Jahr.",
+        "bis": "2026-09-30"
+      },
+      "gemeldet": "2026-11-05",
+      "I": {
+        "stufe": "schwach",
+        "text": "323 Großanleger halten die Aktie, 2 mehr als im Vorquartal (Stand 30. September 2026).",
+        "bis": "2026-09-30"
+      }
+    },
+    "ABBV": {
+      "C": {
+        "stufe": "schwach",
+        "text": "Gewinn je Aktie über +500 % und Umsatz +10 % zum Vorjahresquartal. Nötig sind beim Umsatz 25 %.",
+        "bis": "2026-09-30"
+      },
+      "A": {
+        "stufe": "nicht",
+        "text": "Gewinn je Aktie in den letzten drei Jahren: −59 %, −12 %, −1 %. Eigenkapital negativ, Rendite nicht messbar. Nötig: jedes Jahr ein Plus, im Schnitt 25 % pro Jahr und 17 % Eigenkapitalrendite.",
+        "bis": "2025-12-31"
+      },
+      "S": {
+        "stufe": "schwach",
+        "text": "Aktienzahl fast unverändert (0,0 % zum Vorjahr), Rückkäufe für 1,5 Mrd. USD von Januar bis September 2026.",
+        "bis": "2026-09-30"
+      },
+      "gemeldet": "2026-11-03",
+      "I": {
+        "stufe": "erfuellt",
+        "text": "4.310 Großanleger halten die Aktie, 97 mehr als im Vorquartal (Stand 30. September 2026).",
+        "bis": "2026-09-30"
+      }
+    },
+    "COST": {
+      "C": {
+        "stufe": "erfuellt",
+        "text": "Gewinn je Aktie +26 % und Umsatz +13 % zum Vorjahresquartal. Der Umsatz wächst seit drei Quartalen immer schneller.",
+        "bis": "2026-11-22"
+      },
+      "A": {
+        "stufe": "schwach",
+        "text": "Gewinn je Aktie drei Jahre in Folge gestiegen, im Schnitt +14 % pro Jahr. Eigenkapitalrendite 26 %. Nötig: im Schnitt 25 % pro Jahr.",
+        "bis": "2026-08-30"
+      },
+      "S": {
+        "stufe": "schwach",
+        "text": "Aktienzahl fast unverändert (−0,1 % zum Vorjahr), Rückkäufe für 274 Mio. USD von September bis November 2026.",
+        "bis": "2026-11-22"
+      },
+      "gemeldet": "2026-12-16",
+      "I": {
+        "stufe": "schwach",
+        "text": "4.228 Großanleger halten die Aktie, 9 weniger als im Vorquartal (Stand 30. September 2026).",
+        "bis": "2026-09-30"
+      }
+    },
+    "VRTX": {
+      "C": {
+        "stufe": "nicht",
+        "text": "Gewinn je Aktie −39 % und Umsatz +12 % zum Vorjahresquartal. Nötig sind jeweils 25 %.",
+        "bis": "2026-09-30"
+      },
+      "A": {
+        "stufe": "nicht",
+        "text": "In den letzten Geschäftsjahren gab es auch Verluste.",
+        "bis": "2025-12-31"
+      },
+      "S": {
+        "stufe": "schwach",
+        "text": "Aktienzahl fast unverändert (−0,9 % zum Vorjahr), Rückkäufe für 933 Mio. USD von Januar bis September 2026.",
+        "bis": "2026-09-30"
+      },
+      "gemeldet": "2026-11-03",
+      "I": {
+        "stufe": "erfuellt",
+        "text": "1.811 Großanleger halten die Aktie, 54 mehr als im Vorquartal (Stand 30. September 2026).",
+        "bis": "2026-09-30"
+      }
+    },
+    "BIIB": {
+      "C": {
+        "stufe": "nicht",
+        "text": "Die Firma macht Verlust, Umsatz +11 %.",
+        "bis": "2026-09-30"
+      },
+      "A": {
+        "stufe": "nicht",
+        "text": "Gewinn je Aktie in den letzten drei Jahren: −62 %, +40 %, −21 %. Eigenkapitalrendite 7 %. Nötig: jedes Jahr ein Plus, im Schnitt 25 % pro Jahr und 17 % Eigenkapitalrendite.",
+        "bis": "2025-12-31"
+      },
+      "S": {
+        "stufe": "schwach",
+        "text": "Aktienzahl fast unverändert (+0,5 % zum Vorjahr).",
+        "bis": "2026-09-30"
+      },
+      "gemeldet": "2026-10-28",
+      "I": {
+        "stufe": "erfuellt",
+        "text": "1.072 Großanleger halten die Aktie, 28 mehr als im Vorquartal (Stand 30. September 2026).",
+        "bis": "2026-09-30"
+      }
+    },
+    "MSFT": {
+      "C": {
+        "stufe": "schwach",
+        "text": "Gewinn je Aktie +32 % und Umsatz +19 % zum Vorjahresquartal. Nötig sind beim Umsatz 25 %.",
+        "bis": "2026-09-30"
+      },
+      "A": {
+        "stufe": "schwach",
+        "text": "Gewinn je Aktie drei Jahre in Folge gestiegen, im Schnitt +23 % pro Jahr. Eigenkapitalrendite 30 %. Nötig: im Schnitt 25 % pro Jahr.",
+        "bis": "2026-06-30"
+      },
+      "S": {
+        "stufe": "schwach",
+        "text": "Aktienzahl fast unverändert (−0,3 % zum Vorjahr), Rückkäufe für 4,4 Mrd. USD von Juli bis September 2026.",
+        "bis": "2026-09-30"
+      },
+      "gemeldet": "2026-10-28",
+      "I": {
+        "stufe": "erfuellt",
+        "text": "6.366 Großanleger halten die Aktie, 150 mehr als im Vorquartal (Stand 30. September 2026).",
+        "bis": "2026-09-30"
+      }
+    },
+    "XYZ": {
+      "C": {
+        "stufe": "schwach",
+        "text": "Gewinn je Aktie +24 % und Umsatz +10 % zum Vorjahresquartal. Nötig sind beim Gewinn 25 %.",
+        "bis": "2026-09-30"
+      },
+      "A": {
+        "stufe": "nicht",
+        "text": "In den letzten Geschäftsjahren gab es auch Verluste.",
+        "bis": "2025-12-31"
+      },
+      "S": {
+        "stufe": "erfuellt",
+        "text": "1,1 % weniger Aktien als vor einem Jahr, Rückkäufe für 701 Mio. USD von Januar bis September 2026.",
+        "bis": "2026-09-30"
+      },
+      "gemeldet": "2026-11-03",
+      "I": {
+        "stufe": "erfuellt",
+        "text": "1.100 Großanleger halten die Aktie, 19 mehr als im Vorquartal (Stand 30. September 2026).",
+        "bis": "2026-09-30"
+      }
+    },
+    "MANH": {
+      "C": {
+        "stufe": "nicht",
+        "text": "Gewinn je Aktie +8 % und Umsatz +11 % zum Vorjahresquartal. Nötig sind beim Gewinn 25 %.",
+        "bis": "2026-09-30"
+      },
+      "A": {
+        "stufe": "schwach",
+        "text": "Gewinn je Aktie drei Jahre in Folge gestiegen, im Schnitt +21 % pro Jahr. Eigenkapitalrendite 70 %. Nötig: im Schnitt 25 % pro Jahr.",
+        "bis": "2025-12-31"
+      },
+      "S": {
+        "stufe": "erfuellt",
+        "text": "3,6 % weniger Aktien als vor einem Jahr, Rückkäufe für 357 Mio. USD von Januar bis September 2026.",
+        "bis": "2026-09-30"
+      },
+      "gemeldet": "2026-10-30",
+      "I": {
+        "stufe": "erfuellt",
+        "text": "570 Großanleger halten die Aktie, 64 mehr als im Vorquartal (Stand 30. September 2026).",
+        "bis": "2026-09-30"
+      }
+    },
+    "MAR": {
+      "C": {
+        "stufe": "nicht",
+        "text": "Gewinn je Aktie +14 % und Umsatz +8 % zum Vorjahresquartal. Nötig sind jeweils 25 %.",
+        "bis": "2026-09-30"
+      },
+      "A": {
+        "stufe": "nicht",
+        "text": "Gewinn je Aktie in den letzten drei Jahren: +41 %, −18 %, +14 %. Eigenkapital negativ, Rendite nicht messbar. Nötig: jedes Jahr ein Plus, im Schnitt 25 % pro Jahr und 17 % Eigenkapitalrendite.",
+        "bis": "2025-12-31"
+      },
+      "S": {
+        "stufe": "erfuellt",
+        "text": "4,1 % weniger Aktien als vor einem Jahr, Rückkäufe für 3,1 Mrd. USD von Januar bis September 2026.",
+        "bis": "2026-09-30"
+      },
+      "gemeldet": "2026-11-02",
+      "I": {
+        "stufe": "erfuellt",
+        "text": "1.769 Großanleger halten die Aktie, 19 mehr als im Vorquartal (Stand 30. September 2026).",
+        "bis": "2026-09-30"
+      }
+    },
+    "NDAQ": {
+      "C": {
+        "stufe": "erfuellt",
+        "text": "Gewinn je Aktie +32 % und Umsatz +21 % zum Vorjahresquartal. Der Umsatz wächst seit drei Quartalen immer schneller.",
+        "bis": "2026-09-30"
+      },
+      "A": {
+        "stufe": "nicht",
+        "text": "Gewinn je Aktie in den letzten drei Jahren: −8 %, −7 %, +60 %. Eigenkapitalrendite 15 %. Nötig: jedes Jahr ein Plus, im Schnitt 25 % pro Jahr und 17 % Eigenkapitalrendite.",
+        "bis": "2025-12-31"
+      },
+      "S": {
+        "stufe": "erfuellt",
+        "text": "2,7 % weniger Aktien als vor einem Jahr, Rückkäufe für 1,2 Mrd. USD von Januar bis September 2026.",
+        "bis": "2026-09-30"
+      },
+      "gemeldet": "2026-10-22",
+      "I": {
+        "stufe": "erfuellt",
+        "text": "1.140 Großanleger halten die Aktie, 57 mehr als im Vorquartal (Stand 30. September 2026).",
+        "bis": "2026-09-30"
+      }
+    },
+    "CVX": {
+      "C": {
+        "stufe": "erfuellt",
+        "text": "Gewinn je Aktie +178 % und Umsatz +36 % zum Vorjahresquartal.",
+        "bis": "2026-09-30"
+      },
+      "A": {
+        "stufe": "nicht",
+        "text": "Gewinn je Aktie in den letzten drei Jahren: −38 %, −14 %, −32 %. Eigenkapitalrendite 7 %. Nötig: jedes Jahr ein Plus, im Schnitt 25 % pro Jahr und 17 % Eigenkapitalrendite.",
+        "bis": "2025-12-31"
+      },
+      "S": {
+        "stufe": "schwach",
+        "text": "Aktienzahl fast unverändert (+0,9 % zum Vorjahr), Rückkäufe für 8,1 Mrd. USD von Januar bis September 2026.",
+        "bis": "2026-09-30"
+      },
+      "gemeldet": "2026-11-05",
+      "I": {
+        "stufe": "erfuellt",
+        "text": "4.306 Großanleger halten die Aktie, 184 mehr als im Vorquartal (Stand 30. September 2026).",
+        "bis": "2026-09-30"
+      }
+    },
+    "XOM": {
+      "C": {
+        "stufe": "erfuellt",
+        "text": "Gewinn je Aktie +111 % und Umsatz +33 % zum Vorjahresquartal.",
+        "bis": "2026-09-30"
+      },
+      "S": {
+        "stufe": "erfuellt",
+        "text": "3,4 % weniger Aktien als vor einem Jahr, Rückkäufe für 15,1 Mrd. USD von Januar bis September 2026.",
+        "bis": "2026-09-30"
+      },
+      "gemeldet": "2026-11-02"
+    },
+    "CHE": {
+      "C": {
+        "stufe": "schwach",
+        "text": "Gewinn je Aktie +22 % und Umsatz +11 % zum Vorjahresquartal. Nötig sind beim Gewinn 25 %.",
+        "bis": "2026-09-30"
+      },
+      "A": {
+        "stufe": "nicht",
+        "text": "Gewinn je Aktie in den letzten drei Jahren: +8 %, +11 %, −8 %. Eigenkapitalrendite 27 %. Nötig: jedes Jahr ein Plus und im Schnitt 25 % pro Jahr.",
+        "bis": "2025-12-31"
+      },
+      "S": {
+        "stufe": "erfuellt",
+        "text": "8,8 % weniger Aktien als vor einem Jahr, Rückkäufe für 350 Mio. USD von Januar bis September 2026.",
+        "bis": "2026-09-30"
+      },
+      "gemeldet": "2026-10-29",
+      "I": {
+        "stufe": "erfuellt",
+        "text": "552 Großanleger halten die Aktie, 17 mehr als im Vorquartal (Stand 30. September 2026).",
+        "bis": "2026-09-30"
+      }
+    },
+    "LH": {
+      "C": {
+        "stufe": "nicht",
+        "text": "Gewinn je Aktie +3 % und Umsatz +7 % zum Vorjahresquartal. Nötig sind jeweils 25 %.",
+        "bis": "2026-09-30"
+      },
+      "A": {
+        "stufe": "nicht",
+        "text": "Gewinn je Aktie in den letzten drei Jahren: −66 %, +85 %, +18 %. Eigenkapitalrendite 10 %. Nötig: jedes Jahr ein Plus, im Schnitt 25 % pro Jahr und 17 % Eigenkapitalrendite.",
+        "bis": "2025-12-31"
+      },
+      "S": {
+        "stufe": "erfuellt",
+        "text": "2,5 % weniger Aktien als vor einem Jahr, Rückkäufe für 452 Mio. USD von Januar bis September 2026.",
+        "bis": "2026-09-30"
+      },
+      "gemeldet": "2026-10-30",
+      "I": {
+        "stufe": "erfuellt",
+        "text": "1.093 Großanleger halten die Aktie, 47 mehr als im Vorquartal (Stand 30. September 2026).",
+        "bis": "2026-09-30"
+      }
+    },
+    "HAS": {
+      "C": {
+        "stufe": "erfuellt",
+        "text": "Gewinn je Aktie +69 % und Umsatz +15 % zum Vorjahresquartal. Der Umsatz wächst seit drei Quartalen immer schneller.",
+        "bis": "2026-09-27"
+      },
+      "A": {
+        "stufe": "nicht",
+        "text": "In den letzten Geschäftsjahren gab es auch Verluste.",
+        "bis": "2025-12-28"
+      },
+      "S": {
+        "stufe": "schwach",
+        "text": "Aktienzahl fast unverändert (+0,2 % zum Vorjahr), Rückkäufe für 149 Mio. USD von Januar bis September 2026.",
+        "bis": "2026-09-27"
+      },
+      "gemeldet": "2026-10-29",
+      "I": {
+        "stufe": "erfuellt",
+        "text": "780 Großanleger halten die Aktie, 8 mehr als im Vorquartal (Stand 30. September 2026).",
+        "bis": "2026-09-30"
+      }
+    },
+    "BSVN": {
+      "A": {
+        "stufe": "nicht",
+        "text": "Gewinn je Aktie in den letzten drei Jahren: −5 %, +59 %, −7 %. Eigenkapitalrendite 17 %. Nötig: jedes Jahr ein Plus und im Schnitt 25 % pro Jahr.",
+        "bis": "2025-12-31"
+      },
+      "S": {
+        "stufe": "schwach",
+        "text": "Aktienzahl fast unverändert (+0,4 % zum Vorjahr).",
+        "bis": "2026-09-30"
+      },
+      "gemeldet": "2026-11-09",
+      "I": {
+        "stufe": "erfuellt",
+        "text": "101 Großanleger halten die Aktie, 2 mehr als im Vorquartal (Stand 30. September 2026).",
+        "bis": "2026-09-30"
+      }
+    },
+    "PAYC": {
+      "C": {
+        "stufe": "erfuellt",
+        "text": "Gewinn je Aktie +53 % und Umsatz +10 % zum Vorjahresquartal. Der Umsatz wächst seit drei Quartalen immer schneller.",
+        "bis": "2026-09-30"
+      },
+      "A": {
+        "stufe": "nicht",
+        "text": "Gewinn je Aktie in den letzten drei Jahren: +22 %, +52 %, −9 %. Eigenkapitalrendite 26 %. Nötig: jedes Jahr ein Plus und im Schnitt 25 % pro Jahr.",
+        "bis": "2025-12-31"
+      },
+      "S": {
+        "stufe": "erfuellt",
+        "text": "21,1 % weniger Aktien als vor einem Jahr, Rückkäufe für 1,4 Mrd. USD von Januar bis September 2026.",
+        "bis": "2026-09-30"
+      },
+      "gemeldet": "2026-11-05",
+      "I": {
+        "stufe": "erfuellt",
+        "text": "714 Großanleger halten die Aktie, 113 mehr als im Vorquartal (Stand 30. September 2026).",
+        "bis": "2026-09-30"
+      }
+    },
+    "RGA": {
+      "C": {
+        "stufe": "schwach",
+        "text": "Gewinn je Aktie +82 % und Umsatz +22 % zum Vorjahresquartal. Nötig sind beim Umsatz 25 %.",
+        "bis": "2026-09-30"
+      },
+      "A": {
+        "stufe": "nicht",
+        "text": "Gewinn je Aktie in den letzten drei Jahren: +76 %, −20 %, +65 %. Eigenkapitalrendite 9 %. Nötig: jedes Jahr ein Plus und 17 % Eigenkapitalrendite.",
+        "bis": "2025-12-31"
+      },
+      "S": {
+        "stufe": "erfuellt",
+        "text": "1,5 % weniger Aktien als vor einem Jahr.",
+        "bis": "2026-09-30"
+      },
+      "gemeldet": "2026-11-06",
+      "I": {
+        "stufe": "erfuellt",
+        "text": "681 Großanleger halten die Aktie, 49 mehr als im Vorquartal (Stand 30. September 2026).",
+        "bis": "2026-09-30"
+      }
+    },
+    "SLDE": {
+      "C": {
+        "stufe": "erfuellt",
+        "text": "Gewinn je Aktie +38 % und Umsatz +36 % zum Vorjahresquartal.",
+        "bis": "2026-09-30"
+      },
+      "S": {
+        "stufe": "erfuellt",
+        "text": "9,3 % weniger Aktien als vor einem Jahr, Rückkäufe für 191 Mio. USD von Januar bis September 2026.",
+        "bis": "2026-09-30"
+      },
+      "gemeldet": "2026-10-29",
+      "I": {
+        "stufe": "erfuellt",
+        "text": "238 Großanleger halten die Aktie, 19 mehr als im Vorquartal (Stand 30. September 2026).",
+        "bis": "2026-09-30"
+      }
+    },
+    "TEVA": {
+      "C": {
+        "stufe": "nicht",
+        "text": "Gewinn je Aktie −46 % und Umsatz −2 % zum Vorjahresquartal. Nötig sind jeweils 25 %.",
+        "bis": "2026-09-30"
+      },
+      "A": {
+        "stufe": "nicht",
+        "text": "In den letzten Geschäftsjahren gab es auch Verluste.",
+        "bis": "2025-12-31"
+      },
+      "S": {
+        "stufe": "schwach",
+        "text": "1,6 % mehr Aktien als vor einem Jahr.",
+        "bis": "2026-09-30"
+      },
+      "gemeldet": "2026-11-03",
+      "I": {
+        "stufe": "nicht",
+        "text": "588 Großanleger halten die Aktie, 86 weniger als im Vorquartal (Stand 30. September 2026).",
+        "bis": "2026-09-30"
+      }
+    }
+  }
+}
