@@ -1,7 +1,7 @@
 {
   "updated": "2026-12-23",
-  "score": 44,
-  "label": "Angst",
+  "score": 50,
+  "label": "Neutral",
   "komponenten": [
     {
       "id": "momentum",
@@ -21,22 +21,22 @@
       "id": "volatilitaet",
       "name": "Volatilität",
       "beschreibung": "VIX gegenüber seinem 50-Tage-Durchschnitt (hoch = Angst)",
-      "score": 89,
-      "wert_text": "-18 % zum Schnitt"
+      "score": 97,
+      "wert_text": "-26 % zum Schnitt"
     },
     {
       "id": "absicherung",
       "name": "Absicherung",
       "beschreibung": "VIX gegenüber dem 3-Monats-VIX: Nachfrage nach kurzfristigem Schutz",
-      "score": 60,
-      "wert_text": "Verhältnis 0,86"
+      "score": 91,
+      "wert_text": "Verhältnis 0,82"
     },
     {
       "id": "ramsch",
       "name": "Ramschanleihen",
       "beschreibung": "Risikoaufschlag für Hochzinsanleihen (niedrig = Gier)",
-      "score": 8,
-      "wert_text": "3,58 Pp. Aufschlag"
+      "score": 9,
+      "wert_text": "3,55 Pp. Aufschlag"
     },
     {
       "id": "hafen",
@@ -1085,7 +1085,7 @@
     },
     {
       "d": "2026-12-23",
-      "v": 44
+      "v": 50
     }
   ],
   "basis": {
