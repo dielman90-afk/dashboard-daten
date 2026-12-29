@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "quelle": "Pflichtmeldungen an die US-Boersenaufsicht SEC (10-Q, 10-K, 13F)",
   "f13": {
     "dateien": [
@@ -11,6 +11,29 @@
     ]
   },
   "aktien": {
+    "PLMR": {
+      "C": {
+        "stufe": "erfuellt",
+        "text": "Gewinn je Aktie +29 % und Umsatz +58 % zum Vorjahresquartal.",
+        "bis": "2026-09-30"
+      },
+      "A": {
+        "stufe": "erfuellt",
+        "text": "Gewinn je Aktie drei Jahre in Folge gestiegen, im Schnitt +53 % pro Jahr. Eigenkapitalrendite 21 %.",
+        "bis": "2025-12-31"
+      },
+      "S": {
+        "stufe": "erfuellt",
+        "text": "1,6 % weniger Aktien als vor einem Jahr, Rückkäufe für 73 Mio. USD von Januar bis September 2026.",
+        "bis": "2026-09-30"
+      },
+      "gemeldet": "2026-11-06",
+      "I": {
+        "stufe": "erfuellt",
+        "text": "369 Großanleger halten die Aktie, 25 mehr als im Vorquartal (Stand 30. September 2026).",
+        "bis": "2026-09-30"
+      }
+    },
     "V": {
       "C": {
         "stufe": "schwach",
@@ -54,29 +77,6 @@
       "I": {
         "stufe": "erfuellt",
         "text": "3.734 Großanleger halten die Aktie, 121 mehr als im Vorquartal (Stand 30. September 2026).",
-        "bis": "2026-09-30"
-      }
-    },
-    "PLMR": {
-      "C": {
-        "stufe": "erfuellt",
-        "text": "Gewinn je Aktie +29 % und Umsatz +58 % zum Vorjahresquartal.",
-        "bis": "2026-09-30"
-      },
-      "A": {
-        "stufe": "erfuellt",
-        "text": "Gewinn je Aktie drei Jahre in Folge gestiegen, im Schnitt +53 % pro Jahr. Eigenkapitalrendite 21 %.",
-        "bis": "2025-12-31"
-      },
-      "S": {
-        "stufe": "erfuellt",
-        "text": "1,6 % weniger Aktien als vor einem Jahr, Rückkäufe für 73 Mio. USD von Januar bis September 2026.",
-        "bis": "2026-09-30"
-      },
-      "gemeldet": "2026-11-06",
-      "I": {
-        "stufe": "erfuellt",
-        "text": "369 Großanleger halten die Aktie, 25 mehr als im Vorquartal (Stand 30. September 2026).",
         "bis": "2026-09-30"
       }
     },
