@@ -1,56 +1,52 @@
 {
-  "updated": "2026-12-23",
-  "score": 50,
+  "updated": "2026-12-24",
+  "score": 54,
   "label": "Neutral",
   "komponenten": [
     {
       "id": "momentum",
       "name": "Kursmomentum",
       "beschreibung": "S&P 500 gegenüber seinem 125-Tage-Durchschnitt",
-      "score": 17,
-      "wert_text": "-2,2 % zum Schnitt"
+      "score": 19,
+      "wert_text": "-1,5 % zum Schnitt"
     },
     {
       "id": "staerke",
       "name": "Kursstärke",
       "beschreibung": "Lage des S&P 500 zwischen 52-Wochen-Tief und -Hoch",
-      "score": 15,
-      "wert_text": "70 % der Spanne"
+      "score": 16,
+      "wert_text": "74 % der Spanne"
     },
     {
       "id": "volatilitaet",
       "name": "Volatilität",
       "beschreibung": "VIX gegenüber seinem 50-Tage-Durchschnitt (hoch = Angst)",
-      "score": 97,
-      "wert_text": "-26 % zum Schnitt"
+      "score": 99,
+      "wert_text": "-30 % zum Schnitt"
     },
     {
       "id": "absicherung",
       "name": "Absicherung",
       "beschreibung": "VIX gegenüber dem 3-Monats-VIX: Nachfrage nach kurzfristigem Schutz",
-      "score": 91,
-      "wert_text": "Verhältnis 0,82"
+      "score": 98,
+      "wert_text": "Verhältnis 0,79"
     },
     {
       "id": "ramsch",
       "name": "Ramschanleihen",
       "beschreibung": "Risikoaufschlag für Hochzinsanleihen (niedrig = Gier)",
       "score": 9,
-      "wert_text": "3,55 Pp. Aufschlag"
+      "wert_text": "3,53 Pp. Aufschlag"
     },
     {
       "id": "hafen",
       "name": "Sicherer Hafen",
       "beschreibung": "Aktien gegen Staatsanleihen, Rendite der letzten 20 Handelstage",
-      "score": 74,
-      "wert_text": "+3,3 Pp. für Aktien"
+      "score": 85,
+      "wert_text": "+5,0 Pp. für Aktien"
     }
   ],
   "historie": [
-    {
-      "d": "2025-12-11",
-      "v": 73
-    },
     {
       "d": "2025-12-12",
       "v": 62
@@ -1086,6 +1082,10 @@
     {
       "d": "2026-12-23",
       "v": 50
+    },
+    {
+      "d": "2026-12-24",
+      "v": 54
     }
   ],
   "basis": {
