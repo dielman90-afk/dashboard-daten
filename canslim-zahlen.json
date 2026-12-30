@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "quelle": "Pflichtmeldungen an die US-Boersenaufsicht SEC (10-Q, 10-K, 13F)",
   "f13": {
     "dateien": [
@@ -31,6 +31,29 @@
       "I": {
         "stufe": "erfuellt",
         "text": "369 Großanleger halten die Aktie, 25 mehr als im Vorquartal (Stand 30. September 2026).",
+        "bis": "2026-09-30"
+      }
+    },
+    "CSCO": {
+      "C": {
+        "stufe": "erfuellt",
+        "text": "Gewinn je Aktie +58 % und Umsatz +24 % zum Vorjahresquartal. Der Umsatz wächst seit drei Quartalen immer schneller.",
+        "bis": "2026-10-24"
+      },
+      "A": {
+        "stufe": "nicht",
+        "text": "Gewinn je Aktie in den letzten drei Jahren: −17 %, +0 %, +31 %. Eigenkapitalrendite 26 %. Nötig: jedes Jahr ein Plus und im Schnitt 25 % pro Jahr.",
+        "bis": "2026-07-25"
+      },
+      "S": {
+        "stufe": "schwach",
+        "text": "Aktienzahl fast unverändert (−0,4 % zum Vorjahr), Rückkäufe für 2,0 Mrd. USD von August bis Oktober 2026.",
+        "bis": "2026-10-24"
+      },
+      "gemeldet": "2026-11-17",
+      "I": {
+        "stufe": "schwach",
+        "text": "4.073 Großanleger halten die Aktie, 2 mehr als im Vorquartal (Stand 30. September 2026).",
         "bis": "2026-09-30"
       }
     },
@@ -80,29 +103,6 @@
         "bis": "2026-09-30"
       }
     },
-    "CSCO": {
-      "C": {
-        "stufe": "erfuellt",
-        "text": "Gewinn je Aktie +58 % und Umsatz +24 % zum Vorjahresquartal. Der Umsatz wächst seit drei Quartalen immer schneller.",
-        "bis": "2026-10-24"
-      },
-      "A": {
-        "stufe": "nicht",
-        "text": "Gewinn je Aktie in den letzten drei Jahren: −17 %, +0 %, +31 %. Eigenkapitalrendite 26 %. Nötig: jedes Jahr ein Plus und im Schnitt 25 % pro Jahr.",
-        "bis": "2026-07-25"
-      },
-      "S": {
-        "stufe": "schwach",
-        "text": "Aktienzahl fast unverändert (−0,4 % zum Vorjahr), Rückkäufe für 2,0 Mrd. USD von August bis Oktober 2026.",
-        "bis": "2026-10-24"
-      },
-      "gemeldet": "2026-11-17",
-      "I": {
-        "stufe": "schwach",
-        "text": "4.073 Großanleger halten die Aktie, 2 mehr als im Vorquartal (Stand 30. September 2026).",
-        "bis": "2026-09-30"
-      }
-    },
     "REGN": {
       "C": {
         "stufe": "erfuellt",
@@ -123,6 +123,24 @@
       "I": {
         "stufe": "erfuellt",
         "text": "1.445 Großanleger halten die Aktie, 105 mehr als im Vorquartal (Stand 30. September 2026).",
+        "bis": "2026-09-30"
+      }
+    },
+    "TKO": {
+      "C": {
+        "stufe": "schwach",
+        "text": "Gewinn je Aktie +183 % und Umsatz +22 % zum Vorjahresquartal. Nötig sind beim Umsatz 25 %.",
+        "bis": "2026-09-30"
+      },
+      "S": {
+        "stufe": "erfuellt",
+        "text": "62,7 % weniger Aktien als vor einem Jahr, Rückkäufe für 1,1 Mrd. USD von Januar bis September 2026.",
+        "bis": "2026-09-30"
+      },
+      "gemeldet": "2026-11-04",
+      "I": {
+        "stufe": "nicht",
+        "text": "632 Großanleger halten die Aktie, 27 weniger als im Vorquartal (Stand 30. September 2026).",
         "bis": "2026-09-30"
       }
     },
@@ -261,6 +279,29 @@
       "I": {
         "stufe": "erfuellt",
         "text": "2.406 Großanleger halten die Aktie, 161 mehr als im Vorquartal (Stand 30. September 2026).",
+        "bis": "2026-09-30"
+      }
+    },
+    "DIS": {
+      "C": {
+        "stufe": "erfuellt",
+        "text": "Gewinn je Aktie +107 % und Umsatz +16 % zum Vorjahresquartal. Der Umsatz wächst seit drei Quartalen immer schneller.",
+        "bis": "2026-10-03"
+      },
+      "A": {
+        "stufe": "nicht",
+        "text": "Gewinn je Aktie in den letzten drei Jahren: +111 %, +152 %, −18 %. Eigenkapitalrendite 9 %. Nötig: jedes Jahr ein Plus und 17 % Eigenkapitalrendite.",
+        "bis": "2026-10-03"
+      },
+      "S": {
+        "stufe": "erfuellt",
+        "text": "4,4 % weniger Aktien als vor einem Jahr, Rückkäufe für 9,0 Mrd. USD von Oktober 2025 bis September 2026.",
+        "bis": "2026-10-03"
+      },
+      "gemeldet": "2026-11-17",
+      "I": {
+        "stufe": "erfuellt",
+        "text": "3.023 Großanleger halten die Aktie, 92 mehr als im Vorquartal (Stand 30. September 2026).",
         "bis": "2026-09-30"
       }
     },
@@ -642,47 +683,6 @@
       "I": {
         "stufe": "erfuellt",
         "text": "780 Großanleger halten die Aktie, 8 mehr als im Vorquartal (Stand 30. September 2026).",
-        "bis": "2026-09-30"
-      }
-    },
-    "BSVN": {
-      "A": {
-        "stufe": "nicht",
-        "text": "Gewinn je Aktie in den letzten drei Jahren: −5 %, +59 %, −7 %. Eigenkapitalrendite 17 %. Nötig: jedes Jahr ein Plus und im Schnitt 25 % pro Jahr.",
-        "bis": "2025-12-31"
-      },
-      "S": {
-        "stufe": "schwach",
-        "text": "Aktienzahl fast unverändert (+0,4 % zum Vorjahr).",
-        "bis": "2026-09-30"
-      },
-      "gemeldet": "2026-11-09",
-      "I": {
-        "stufe": "erfuellt",
-        "text": "101 Großanleger halten die Aktie, 2 mehr als im Vorquartal (Stand 30. September 2026).",
-        "bis": "2026-09-30"
-      }
-    },
-    "PAYC": {
-      "C": {
-        "stufe": "erfuellt",
-        "text": "Gewinn je Aktie +53 % und Umsatz +10 % zum Vorjahresquartal. Der Umsatz wächst seit drei Quartalen immer schneller.",
-        "bis": "2026-09-30"
-      },
-      "A": {
-        "stufe": "nicht",
-        "text": "Gewinn je Aktie in den letzten drei Jahren: +22 %, +52 %, −9 %. Eigenkapitalrendite 26 %. Nötig: jedes Jahr ein Plus und im Schnitt 25 % pro Jahr.",
-        "bis": "2025-12-31"
-      },
-      "S": {
-        "stufe": "erfuellt",
-        "text": "21,1 % weniger Aktien als vor einem Jahr, Rückkäufe für 1,4 Mrd. USD von Januar bis September 2026.",
-        "bis": "2026-09-30"
-      },
-      "gemeldet": "2026-11-05",
-      "I": {
-        "stufe": "erfuellt",
-        "text": "714 Großanleger halten die Aktie, 113 mehr als im Vorquartal (Stand 30. September 2026).",
         "bis": "2026-09-30"
       }
     }
