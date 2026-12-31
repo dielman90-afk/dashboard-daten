@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "basis": {
     "benchmark": "SPY",
     "quelle": "Yahoo Finance Chart-API (dividendenbereinigt), serverseitig abgerufen",
@@ -11,44 +11,45 @@
     },
     "fenster_datum": {
       "kurz": [
-        "2026-12-21",
-        "2026-12-29"
+        "2026-12-22",
+        "2026-12-30"
       ],
       "mittel": [
-        "2026-11-27",
-        "2026-12-29"
+        "2026-11-30",
+        "2026-12-30"
       ],
       "lang": [
-        "2026-09-29",
-        "2026-12-29"
+        "2026-09-30",
+        "2026-12-30"
       ]
     },
     "handelstage": 251,
     "version": 1
   },
-  "risk_score": 76,
-  "risk_label": "Ausgepraegt zyklisch",
-  "risk_spread": 3.5,
+  "risk_score": 67,
+  "risk_label": "Zyklisch",
+  "risk_spread": 2.15,
   "schlagzeile": {
-    "richtung": "zufluss",
-    "ticker": "XLC",
-    "name": "Kommunikation",
-    "rs_1m": 6.9,
-    "score": 77,
+    "richtung": "breit",
+    "ticker": null,
+    "name": null,
+    "rs_1m": null,
+    "score": null,
     "gegenpol": {
       "ticker": "XLB",
       "name": "Rohstoffe",
-      "rs_1m": -4.8
+      "rs_1m": -4.3
     }
   },
   "top_zufluss": [
-    "XLC",
-    "XLE",
-    "XLRE"
+    "XLRE",
+    "XLK",
+    "XLE"
   ],
   "top_abfluss": [
-    "XLY",
-    "XLK"
+    "XLB",
+    "XLP",
+    "XLF"
   ],
   "sektoren": [
     {
@@ -56,79 +57,79 @@
       "name": "Kommunikation",
       "gruppe": "zyklisch",
       "rang": 1,
-      "score": 77,
-      "quadrant": "fuehrend",
-      "richtung": "seitwaerts",
-      "rs_1w": 0.0,
-      "rs_1m": 6.9,
-      "rs_3m": 7.8,
-      "rendite_1m": 8.3,
-      "volumen_schub": 0.64,
-      "kaufdruck": 0.27
+      "score": 66,
+      "quadrant": "schwaechelnd",
+      "richtung": "fallend",
+      "rs_1w": -1.6,
+      "rs_1m": 5.3,
+      "rs_3m": 7.5,
+      "rendite_1m": 5.1,
+      "volumen_schub": 0.68,
+      "kaufdruck": 0.18
     },
     {
       "ticker": "XLE",
       "name": "Energie",
       "gruppe": "ohne_wertung",
       "rang": 2,
-      "score": 69,
+      "score": 63,
       "quadrant": "fuehrend",
       "richtung": "steigend",
-      "rs_1w": 3.6,
-      "rs_1m": 1.6,
+      "rs_1w": 1.9,
+      "rs_1m": 1.5,
       "rs_3m": 6.6,
-      "rendite_1m": 3.0,
-      "volumen_schub": 0.69,
-      "kaufdruck": 0.28
-    },
-    {
-      "ticker": "XLRE",
-      "name": "Immobilien",
-      "gruppe": "ohne_wertung",
-      "rang": 3,
-      "score": 61,
-      "quadrant": "fuehrend",
-      "richtung": "steigend",
-      "rs_1w": 1.5,
-      "rs_1m": 1.2,
-      "rs_3m": 12.9,
-      "rendite_1m": 2.6,
-      "volumen_schub": 0.57,
-      "kaufdruck": 0.16
-    },
-    {
-      "ticker": "XLI",
-      "name": "Industrie",
-      "gruppe": "zyklisch",
-      "rang": 4,
-      "score": 58,
-      "quadrant": "fuehrend",
-      "richtung": "steigend",
-      "rs_1w": 0.8,
-      "rs_1m": 1.1,
-      "rs_3m": 3.7,
-      "rendite_1m": 2.5,
-      "volumen_schub": 0.54,
-      "kaufdruck": 0.18
+      "rendite_1m": 1.4,
+      "volumen_schub": 0.6,
+      "kaufdruck": 0.21
     },
     {
       "ticker": "XLK",
       "name": "Technologie",
       "gruppe": "zyklisch",
-      "rang": 5,
-      "score": 54,
-      "quadrant": "schwaechelnd",
-      "richtung": "fallend",
-      "rs_1w": -2.0,
-      "rs_1m": 2.6,
-      "rs_3m": -11.0,
-      "rendite_1m": 4.0,
-      "volumen_schub": 0.55,
-      "kaufdruck": 0.14
+      "rang": 3,
+      "score": 61,
+      "quadrant": "fuehrend",
+      "richtung": "seitwaerts",
+      "rs_1w": 0.2,
+      "rs_1m": 2.4,
+      "rs_3m": -11.4,
+      "rendite_1m": 2.3,
+      "volumen_schub": 0.52,
+      "kaufdruck": 0.05
     },
     {
-      "ticker": "XLU",
-      "name": "Versorger",
+      "ticker": "XLRE",
+      "name": "Immobilien",
+      "gruppe": "ohne_wertung",
+      "rang": 4,
+      "score": 61,
+      "quadrant": "fuehrend",
+      "richtung": "seitwaerts",
+      "rs_1w": -0.0,
+      "rs_1m": 2.5,
+      "rs_3m": 13.3,
+      "rendite_1m": 2.4,
+      "volumen_schub": 0.61,
+      "kaufdruck": 0.19
+    },
+    {
+      "ticker": "XLI",
+      "name": "Industrie",
+      "gruppe": "zyklisch",
+      "rang": 5,
+      "score": 57,
+      "quadrant": "fuehrend",
+      "richtung": "steigend",
+      "rs_1w": 0.7,
+      "rs_1m": 1.0,
+      "rs_3m": 4.9,
+      "rendite_1m": 0.9,
+      "volumen_schub": 0.51,
+      "kaufdruck": 0.11
+    },
+    {
+      "ticker": "XLV",
+      "name": "Gesundheit",
       "gruppe": "defensiv",
       "rang": 6,
       "score": 50,
@@ -136,92 +137,92 @@
       "richtung": "steigend",
       "rs_1w": 1.1,
       "rs_1m": -0.9,
-      "rs_3m": 14.0,
-      "rendite_1m": 0.5,
-      "volumen_schub": 0.44,
-      "kaufdruck": 0.09
+      "rs_3m": 11.7,
+      "rendite_1m": -1.0,
+      "volumen_schub": 0.51,
+      "kaufdruck": -0.09
     },
     {
-      "ticker": "XLV",
-      "name": "Gesundheit",
+      "ticker": "XLU",
+      "name": "Versorger",
       "gruppe": "defensiv",
       "rang": 7,
-      "score": 45,
-      "quadrant": "zufluss",
-      "richtung": "steigend",
-      "rs_1w": 1.4,
-      "rs_1m": -2.4,
-      "rs_3m": 10.2,
-      "rendite_1m": -1.0,
-      "volumen_schub": 0.54,
-      "kaufdruck": -0.11
+      "score": 47,
+      "quadrant": "abfluss",
+      "richtung": "seitwaerts",
+      "rs_1w": -0.3,
+      "rs_1m": -0.3,
+      "rs_3m": 13.9,
+      "rendite_1m": -0.5,
+      "volumen_schub": 0.43,
+      "kaufdruck": 0.1
     },
     {
       "ticker": "XLF",
       "name": "Finanzen",
       "gruppe": "zyklisch",
       "rang": 8,
-      "score": 41,
-      "quadrant": "zufluss",
-      "richtung": "steigend",
-      "rs_1w": 1.2,
-      "rs_1m": -3.1,
-      "rs_3m": 7.4,
-      "rendite_1m": -1.7,
-      "volumen_schub": 0.49,
+      "score": 42,
+      "quadrant": "abfluss",
+      "richtung": "seitwaerts",
+      "rs_1w": 0.2,
+      "rs_1m": -2.0,
+      "rs_3m": 8.2,
+      "rendite_1m": -2.2,
+      "volumen_schub": 0.46,
+      "kaufdruck": -0.18
+    },
+    {
+      "ticker": "XLP",
+      "name": "Basiskonsum",
+      "gruppe": "defensiv",
+      "rang": 9,
+      "score": 40,
+      "quadrant": "abfluss",
+      "richtung": "seitwaerts",
+      "rs_1w": 0.0,
+      "rs_1m": -2.3,
+      "rs_3m": 14.4,
+      "rendite_1m": -2.4,
+      "volumen_schub": 0.4,
       "kaufdruck": -0.2
     },
     {
       "ticker": "XLY",
       "name": "Zyklischer Konsum",
       "gruppe": "zyklisch",
-      "rang": 9,
+      "rang": 10,
       "score": 40,
       "quadrant": "abfluss",
       "richtung": "seitwaerts",
-      "rs_1w": 0.1,
-      "rs_1m": -2.5,
-      "rs_3m": 12.1,
-      "rendite_1m": -1.1,
+      "rs_1w": -0.5,
+      "rs_1m": -1.8,
+      "rs_3m": 12.4,
+      "rendite_1m": -1.9,
       "volumen_schub": 0.52,
-      "kaufdruck": -0.01
-    },
-    {
-      "ticker": "XLP",
-      "name": "Basiskonsum",
-      "gruppe": "defensiv",
-      "rang": 10,
-      "score": 38,
-      "quadrant": "zufluss",
-      "richtung": "steigend",
-      "rs_1w": 1.6,
-      "rs_1m": -4.2,
-      "rs_3m": 13.5,
-      "rendite_1m": -2.7,
-      "volumen_schub": 0.44,
-      "kaufdruck": -0.23
+      "kaufdruck": -0.08
     },
     {
       "ticker": "XLB",
       "name": "Rohstoffe",
       "gruppe": "ohne_wertung",
       "rang": 11,
-      "score": 36,
-      "quadrant": "zufluss",
-      "richtung": "steigend",
-      "rs_1w": 1.7,
-      "rs_1m": -4.8,
-      "rs_3m": 6.0,
-      "rendite_1m": -3.4,
-      "volumen_schub": 0.58,
+      "score": 33,
+      "quadrant": "abfluss",
+      "richtung": "seitwaerts",
+      "rs_1w": 0.4,
+      "rs_1m": -4.3,
+      "rs_3m": 5.7,
+      "rendite_1m": -4.4,
+      "volumen_schub": 0.55,
       "kaufdruck": 0.01
     }
   ],
   "markt": {
-    "stand": "2026-12-29",
+    "stand": "2026-12-30",
     "phase": "erholungsversuch",
     "seit": "2026-12-16",
-    "tag": 9,
+    "tag": 10,
     "bestaetigt_durch": [],
     "regeln": {
       "mindest_plus": 1.25,
@@ -231,10 +232,10 @@
     "indizes": [
       {
         "name": "S&P 500",
-        "vom_hoch": -5.4,
+        "vom_hoch": -6.2,
         "ueber_50": false,
         "ueber_200": false,
-        "verkaufstage": 1,
+        "verkaufstage": 2,
         "tage": [
           {
             "datum": "2026-12-16",
@@ -279,14 +280,19 @@
           {
             "datum": "2026-12-29",
             "pct": -0.34,
+            "mehr_handel": true
+          },
+          {
+            "datum": "2026-12-30",
+            "pct": -0.84,
             "mehr_handel": false
           }
         ]
       },
       {
         "name": "Nasdaq",
-        "vom_hoch": -9.7,
-        "ueber_50": true,
+        "vom_hoch": -10.4,
+        "ueber_50": false,
         "ueber_200": false,
         "verkaufstage": 1,
         "tage": [
@@ -333,6 +339,11 @@
           {
             "datum": "2026-12-29",
             "pct": -0.61,
+            "mehr_handel": false
+          },
+          {
+            "datum": "2026-12-30",
+            "pct": -0.83,
             "mehr_handel": false
           }
         ]
