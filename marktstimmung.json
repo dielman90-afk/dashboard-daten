@@ -1,21 +1,21 @@
 {
-  "updated": "2026-12-29",
-  "score": 45,
+  "updated": "2026-12-30",
+  "score": 39,
   "label": "Angst",
   "komponenten": [
     {
       "id": "momentum",
       "name": "Kursmomentum",
       "beschreibung": "S&P 500 gegenüber seinem 125-Tage-Durchschnitt",
-      "score": 18,
-      "wert_text": "-2,0 % zum Schnitt"
+      "score": 15,
+      "wert_text": "-2,8 % zum Schnitt"
     },
     {
       "id": "staerke",
       "name": "Kursstärke",
       "beschreibung": "Lage des S&P 500 zwischen 52-Wochen-Tief und -Hoch",
-      "score": 15,
-      "wert_text": "71 % der Spanne"
+      "score": 12,
+      "wert_text": "67 % der Spanne"
     },
     {
       "id": "volatilitaet",
@@ -42,15 +42,11 @@
       "id": "hafen",
       "name": "Sicherer Hafen",
       "beschreibung": "Aktien gegen Staatsanleihen, Rendite der letzten 20 Handelstage",
-      "score": 55,
-      "wert_text": "+1,5 Pp. für Aktien"
+      "score": 27,
+      "wert_text": "-0,9 Pp. für Aktien"
     }
   ],
   "historie": [
-    {
-      "d": "2025-12-16",
-      "v": 57
-    },
     {
       "d": "2025-12-17",
       "v": 45
@@ -1085,7 +1081,11 @@
     },
     {
       "d": "2026-12-29",
-      "v": 45
+      "v": 46
+    },
+    {
+      "d": "2026-12-30",
+      "v": 39
     }
   ],
   "basis": {
