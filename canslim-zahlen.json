@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "quelle": "Pflichtmeldungen an die US-Boersenaufsicht SEC (10-Q, 10-K, 13F)",
   "f13": {
     "dateien": [
@@ -11,6 +11,29 @@
     ]
   },
   "aktien": {
+    "CRWD": {
+      "C": {
+        "stufe": "schwach",
+        "text": "Aus Verlust wurde Gewinn, Umsatz +28 %.",
+        "bis": "2026-10-31"
+      },
+      "A": {
+        "stufe": "nicht",
+        "text": "In den letzten Geschäftsjahren gab es auch Verluste.",
+        "bis": "2026-01-31"
+      },
+      "S": {
+        "stufe": "nicht",
+        "text": "4,7 % mehr Aktien als vor einem Jahr, trotz Rückkäufen für 176 Mio. USD von Februar bis Oktober 2026.",
+        "bis": "2026-10-31"
+      },
+      "gemeldet": "2026-11-23",
+      "I": {
+        "stufe": "erfuellt",
+        "text": "2.778 Großanleger halten die Aktie, 321 mehr als im Vorquartal (Stand 30. September 2026).",
+        "bis": "2026-09-30"
+      }
+    },
     "PLMR": {
       "C": {
         "stufe": "erfuellt",
@@ -103,6 +126,24 @@
         "bis": "2026-09-30"
       }
     },
+    "TKO": {
+      "C": {
+        "stufe": "schwach",
+        "text": "Gewinn je Aktie +183 % und Umsatz +22 % zum Vorjahresquartal. Nötig sind beim Umsatz 25 %.",
+        "bis": "2026-09-30"
+      },
+      "S": {
+        "stufe": "erfuellt",
+        "text": "62,7 % weniger Aktien als vor einem Jahr, Rückkäufe für 1,1 Mrd. USD von Januar bis September 2026.",
+        "bis": "2026-09-30"
+      },
+      "gemeldet": "2026-11-04",
+      "I": {
+        "stufe": "nicht",
+        "text": "632 Großanleger halten die Aktie, 27 weniger als im Vorquartal (Stand 30. September 2026).",
+        "bis": "2026-09-30"
+      }
+    },
     "REGN": {
       "C": {
         "stufe": "erfuellt",
@@ -123,47 +164,6 @@
       "I": {
         "stufe": "erfuellt",
         "text": "1.445 Großanleger halten die Aktie, 105 mehr als im Vorquartal (Stand 30. September 2026).",
-        "bis": "2026-09-30"
-      }
-    },
-    "TKO": {
-      "C": {
-        "stufe": "schwach",
-        "text": "Gewinn je Aktie +183 % und Umsatz +22 % zum Vorjahresquartal. Nötig sind beim Umsatz 25 %.",
-        "bis": "2026-09-30"
-      },
-      "S": {
-        "stufe": "erfuellt",
-        "text": "62,7 % weniger Aktien als vor einem Jahr, Rückkäufe für 1,1 Mrd. USD von Januar bis September 2026.",
-        "bis": "2026-09-30"
-      },
-      "gemeldet": "2026-11-04",
-      "I": {
-        "stufe": "nicht",
-        "text": "632 Großanleger halten die Aktie, 27 weniger als im Vorquartal (Stand 30. September 2026).",
-        "bis": "2026-09-30"
-      }
-    },
-    "CRWD": {
-      "C": {
-        "stufe": "schwach",
-        "text": "Aus Verlust wurde Gewinn, Umsatz +28 %.",
-        "bis": "2026-10-31"
-      },
-      "A": {
-        "stufe": "nicht",
-        "text": "In den letzten Geschäftsjahren gab es auch Verluste.",
-        "bis": "2026-01-31"
-      },
-      "S": {
-        "stufe": "nicht",
-        "text": "4,7 % mehr Aktien als vor einem Jahr, trotz Rückkäufen für 176 Mio. USD von Februar bis Oktober 2026.",
-        "bis": "2026-10-31"
-      },
-      "gemeldet": "2026-11-23",
-      "I": {
-        "stufe": "erfuellt",
-        "text": "2.778 Großanleger halten die Aktie, 321 mehr als im Vorquartal (Stand 30. September 2026).",
         "bis": "2026-09-30"
       }
     },
@@ -302,6 +302,29 @@
       "I": {
         "stufe": "erfuellt",
         "text": "3.023 Großanleger halten die Aktie, 92 mehr als im Vorquartal (Stand 30. September 2026).",
+        "bis": "2026-09-30"
+      }
+    },
+    "S": {
+      "C": {
+        "stufe": "nicht",
+        "text": "Die Firma macht Verlust, Umsatz +22 %.",
+        "bis": "2026-10-31"
+      },
+      "A": {
+        "stufe": "nicht",
+        "text": "In den letzten Geschäftsjahren gab es auch Verluste.",
+        "bis": "2026-01-31"
+      },
+      "S": {
+        "stufe": "nicht",
+        "text": "3,9 % mehr Aktien als vor einem Jahr, trotz Rückkäufen für 150 Mio. USD von Februar bis Oktober 2026.",
+        "bis": "2026-10-31"
+      },
+      "gemeldet": "2026-12-04",
+      "I": {
+        "stufe": "erfuellt",
+        "text": "509 Großanleger halten die Aktie, 21 mehr als im Vorquartal (Stand 30. September 2026).",
         "bis": "2026-09-30"
       }
     },
@@ -660,29 +683,6 @@
       "I": {
         "stufe": "erfuellt",
         "text": "1.093 Großanleger halten die Aktie, 47 mehr als im Vorquartal (Stand 30. September 2026).",
-        "bis": "2026-09-30"
-      }
-    },
-    "HAS": {
-      "C": {
-        "stufe": "erfuellt",
-        "text": "Gewinn je Aktie +69 % und Umsatz +15 % zum Vorjahresquartal. Der Umsatz wächst seit drei Quartalen immer schneller.",
-        "bis": "2026-09-27"
-      },
-      "A": {
-        "stufe": "nicht",
-        "text": "In den letzten Geschäftsjahren gab es auch Verluste.",
-        "bis": "2025-12-28"
-      },
-      "S": {
-        "stufe": "schwach",
-        "text": "Aktienzahl fast unverändert (+0,2 % zum Vorjahr), Rückkäufe für 149 Mio. USD von Januar bis September 2026.",
-        "bis": "2026-09-27"
-      },
-      "gemeldet": "2026-10-29",
-      "I": {
-        "stufe": "erfuellt",
-        "text": "780 Großanleger halten die Aktie, 8 mehr als im Vorquartal (Stand 30. September 2026).",
         "bis": "2026-09-30"
       }
     }
